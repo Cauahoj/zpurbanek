@@ -174,7 +174,7 @@ h3 { font-size: 22px; line-height: 1.2; }
   transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s var(--ease);
   background: var(--surface-2);
 }
-.photo-frame img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); }
+.photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; transform: scale(1.08); }
 .photo-frame::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
   background: radial-gradient(500px circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,.28), transparent 42%);
@@ -290,6 +290,7 @@ h3 { font-size: 22px; line-height: 1.2; }
 .about__photos figure:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
 .about__photos figure:not(:first-child) { aspect-ratio: 3 / 4; }
 .about__photos img { width: 100%; height: 100%; object-fit: cover; }
+.about__photos figure:first-child img { object-position: 50% 42%; }
 .about__sign { margin-top: 26px; display: flex; align-items: center; gap: 14px; font-size: 15px; color: var(--muted); }
 .about__sign b { display: block; color: var(--text); font-size: 17px; }
 
@@ -301,7 +302,9 @@ h3 { font-size: 22px; line-height: 1.2; }
   flex: 0 0 auto; width: clamp(260px, 26vw, 340px); aspect-ratio: 3 / 4; border-radius: var(--radius); overflow: hidden; position: relative;
   background: var(--surface-2); cursor: zoom-in; text-align: left;
 }
-.work--wide { width: clamp(340px, 40vw, 520px); }
+.hscroll__track { align-items: flex-start; }
+/* na šířku: stejná výška jako karty 3:4 (šířka × 16/9), poměr 4:3 */
+.work--wide { width: clamp(462px, 46.2vw, 604px); aspect-ratio: 4 / 3; }
 .work img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); }
 .work figcaption {
   position: absolute; inset: auto 0 0 0; padding: 48px 20px 18px; color: #fff; font-weight: 600; font-size: 15.5px; line-height: 1.35;
@@ -468,6 +471,7 @@ a.ci:hover { border-color: var(--accent); transform: translateX(4px); }
   .nav { display: none; }
   .burger { display: block; }
   .services { grid-template-columns: 1fr 1fr; }
+  .services .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @media (max-width: 900px) {
   .hero__grid, .cont, .about, .process, .reviews, .contact { grid-template-columns: 1fr; }
