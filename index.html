@@ -1,621 +1,1053 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Zemní práce Urbánek – výkopy, demolice a kontejnery | Katov, Velká Bíteš, Tišnov</title>
-  <meta name="description" content="Zemní a výkopové práce, demolice, kontejnery na suť 3–10 m³, terénní úpravy a příjezdové cesty. Katov, Velká Bíteš, Tišnov a okolí, po domluvě celá ČR. Nacenění zdarma. Tel: +420 777 310 268." />
-  <meta name="theme-color" content="#1A1A1A" />
-  <link rel="canonical" href="https://www.zemniprace-urbanek.cz/" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Zemní práce Urbánek: výkopy, přípojky a demolice | Velká Bíteš, Tišnov</title>
+<link rel="canonical" href="https://zemniprace-urbanek.cz/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://zemniprace-urbanek.cz/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="description" content="Výkopy, přípojky a sítě, demolice, cesty a betonáže na Bítešsku a Tišnovsku. Vlastní technika z Katova, prohlídka a nacenění zdarma, tel. 777 310 268." />
+<meta property="og:title" content="Zemní práce Urbánek, Katov" />
+<meta property="og:description" content="Výkopy, přípojky, demolice a cesty na Bítešsku a Tišnovsku. Nacenění zdarma." />
+<meta property="og:image" content="https://zemniprace-urbanek.cz/og-foto.jpg" />
+<meta property="og:locale" content="cs_CZ" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","url":"https://zemniprace-urbanek.cz/","image":"https://zemniprace-urbanek.cz/og-foto.jpg","name":"Zemní práce Urbánek","telephone":"+420777310268","email":"zpurbanek@seznam.cz","taxID":"07339364","address":{"@type":"PostalAddress","streetAddress":"Katov 87","postalCode":"594 55","addressLocality":"Katov","addressCountry":"CZ"},"areaServed":["Velká Bíteš","Tišnov","Žďár nad Sázavou","Brno-venkov"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"3"},"sameAs":["https://www.instagram.com/zpurbanek/"]}</script>
+<meta name="theme-color" content="#1E1B18" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap&subset=latin-ext" rel="stylesheet" />
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Koncept A+B: řez terénem jako na geologickém výkresu (klidné vrstvy, tenké vrstevnice) a vpravo silnice z Katova,
+   po které jede Urbánkovo modré Volvo. Žlutá z loga (#F5C100, stejná jako na původním webu) na hlavní akci, zvýrazněných slovech
+   a v jednom žlutém pruhu přes celou šířku. Modrá jen na Volvu. */
+:root{
+  --l0:#1E1B18; --l1:#23201C; --l2:#29251F; --l3:#2F2A23; --l4:#2D2B28; --l5:#212223;
+  --bg:var(--l0); --surface:#2A2620; --dark:#161514;
+  --text:#ECE6DE; --muted:#B0A698; --faint:#9D9487; --line:rgba(236,230,222,.13); --line-2:rgba(236,230,222,.24);
+  --accent:#F5C100; --accent-ink:#1E1B18;
+  --radius:2px; --shadow:none; --ease:cubic-bezier(.2,.7,.2,1);
+  --font:'Archivo',system-ui,sans-serif; --rail:106px;
+}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17.5px/1.65 var(--font);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font);font-stretch:112%;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.012em}
+h2{font-size:clamp(30px,3.3vw,44px)}
+h3{font-size:19px;font-weight:650;font-stretch:105%;line-height:1.3}
+p{margin:0 0 1em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wrap{padding-right:max(24px,calc(24px + var(--rail) - (100vw - 1180px)/2))}
+@media (max-width:759px){:root{--rail:40px}.wrap{padding-left:18px;padding-right:calc(10px + var(--rail))}}
+.muted{color:var(--muted)}
+.acc{color:var(--accent)}
+.lead{font-size:19px;color:var(--muted);max-width:44ch}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 var(--font);text-decoration:none;padding:16px 22px;border-radius:var(--radius);border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn--accent{background:var(--accent);color:var(--accent-ink)}
+.btn--accent:hover{background:#FFD21F}
+.btn--line{border-color:var(--line-2);color:var(--text)}
+.btn--line:hover{border-color:var(--text)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.link{color:var(--text);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:5px;font-weight:600}
+.link:hover{text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.ph{display:inline-block;background:rgba(245,193,0,.12);color:#E9D58A;border:1px dashed rgba(245,193,0,.45);padding:2px 8px;font-size:.82em;font-weight:500}
 
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="cs_CZ" />
-  <meta property="og:title" content="Zemní práce Urbánek – výkopy, demolice a kontejnery" />
-  <meta property="og:description" content="Výkopy, demolice, kontejnery na suť, terénní úpravy a cesty na Velkobítešsku a Tišnovsku, po domluvě po celé ČR. Nacenění zdarma." />
-  <meta property="og:url" content="https://www.zemniprace-urbanek.cz/" />
-  <meta property="og:image" content="https://www.zemniprace-urbanek.cz/og-foto.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
+/* Vrstvy a vrstevnice */
+.layer{position:relative;background:var(--c);padding-block:clamp(84px,10vw,132px)}
+.contour{position:absolute;left:0;top:-22px;width:100%;height:24px;display:block}
+.contour{fill:var(--c)}
+.contour--flip{transform:scaleX(-1)}
+.l1{--c:var(--l1)}.l2{--c:var(--l2)}.l3{--c:var(--l3)}.l4{--c:var(--l4)}.l5{--c:var(--l5)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;align-items:end;margin-bottom:44px}
+.sec-head p{margin:0}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr}}
 
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png" />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="apple-touch-icon" href="favicon.png" />
+/* Hlavička */
+.header{position:fixed;top:0;left:0;right:0;z-index:30;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.header.is-solid{background:var(--l0);border-color:var(--line)} /* plná, bez rozmazání: přes žlutý pruh by žlutá prosakovala do hlavičky */
+.header__in{display:flex;align-items:center;gap:28px;height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{font-stretch:112%;font-weight:700;font-size:18px}
+.logo small{display:block;font-size:12.5px;color:var(--muted);font-weight:400;font-stretch:100%}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-size:15px;color:var(--muted)}
+.nav a:hover{color:var(--text)}
+.header__tel{font-weight:600;text-decoration:none;white-space:nowrap}
+.header .btn{padding:12px 16px;font-size:15px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:1.5px;background:var(--text);margin:6px 9px}
+.mnav{display:none}
+@media (max-width:999px){
+  .nav,.header .btn,.header__tel{display:none}.burger{display:block}
+  .mnav{display:grid;position:fixed;inset:74px 0 auto;background:var(--l0);padding:8px 24px 24px;z-index:29;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s var(--ease)}
+  .mnav.open{transform:none}
+  .mnav a{padding:14px 0;text-decoration:none;font-stretch:112%;font-weight:650;font-size:22px;border-bottom:1px solid var(--line)}
+}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap&subset=latin-ext" rel="stylesheet" />
-  <link rel="preload" as="image" href="img/01-hero-volvo-sklapec-snih-1024.webp" imagesrcset="img/01-hero-volvo-sklapec-snih-768.webp 768w, img/01-hero-volvo-sklapec-snih-1024.webp 1024w" imagesizes="(max-width: 900px) 92vw, 46vw" />
+/* Hero: fotka přes celou plochu, text vlevo dole přes tmavý přechod */
+.hero{position:relative;background:var(--l0);overflow:hidden;min-height:max(620px,100svh);display:flex;flex-direction:column;justify-content:flex-end;padding:120px 0 0}
+.hero-photo{position:absolute;inset:0;margin:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:100% 40%;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,21,18,.94) 0%,rgba(24,21,18,.86) 34%,rgba(24,21,18,.35) 58%,rgba(24,21,18,0) 75%),linear-gradient(0deg,rgba(24,21,18,.85) 0%,rgba(24,21,18,0) 30%),linear-gradient(180deg,rgba(24,21,18,.7) 0%,rgba(24,21,18,0) 22%)}
+.hero-photo figcaption{position:absolute;right:calc(var(--rail) + 16px);bottom:22px;z-index:1;font-size:13.5px;color:#D8D0C4;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero-photo figcaption b{color:#fff;font-weight:600}
+.hero__grid{position:relative;z-index:1;display:block}
+.hero__grid>div{max-width:min(1120px,68vw)}
+.hero h1{font-size:clamp(40px,5.2vw,92px);line-height:1.02;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--accent)}
+.hero .lead{margin:26px 0 34px;color:#DDD5C9;font-size:clamp(18px,1.25vw,21px);max-width:44ch}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .btn--line{background:rgba(24,21,18,.45);backdrop-filter:blur(4px)}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin:44px 0 54px;border-top:1px solid rgba(236,230,222,.25)}
+.facts div{padding:16px 28px 0 0;font-size:14.5px;color:#CFC6B8}
+.facts b{display:block;color:var(--text);font-size:19px;font-weight:650}
+.facts a{color:#CFC6B8}
+@media (max-width:860px){.hero{min-height:0;padding-top:clamp(250px,44svh,400px)}.hero-photo{bottom:auto;height:clamp(330px,56svh,500px)}.hero-photo img{object-position:80% 46%}.hero-photo::after{background:linear-gradient(0deg,var(--l0) 0%,rgba(30,27,24,.75) 22%,rgba(30,27,24,0) 50%,rgba(30,27,24,0) 78%,rgba(30,27,24,.6) 100%)}.hero-photo figcaption{top:84px;bottom:auto;right:12px;left:18px;font-size:12.5px}.facts{margin-bottom:40px}.facts div{padding-right:20px}}
+/* Mobil: text v hero zarovnaný vlevo jako ostatní sekce a s odstupem od silnice. Drobné texty na fotce s kontrastem aspoň 4,5:1. */
+@media (max-width:768px){
+  .hero .hero__grid{width:100%;padding-right:calc(var(--rail) + 40px)}
+  .hero__grid>div{max-width:none}
+}
+/* fotka je nahoře pod hlavičkou na celé mobilní variantě hera (do 860 px) */
+@media (max-width:860px){
+  .hero-photo figcaption{right:auto;max-width:calc(100% - 18px - var(--rail) - 12px);color:#ECE6DE;background:rgba(24,21,18,.74);padding:3px 8px;text-shadow:none}
+  .header:not(.is-solid){background:linear-gradient(180deg,rgba(24,21,18,.8) 0%,rgba(24,21,18,.66) 100%)}
+  .logo small{color:#D8D0C4}
+}
 
-  <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="styles.css?v=20261101c" />
+/* Silnice z Katova vpravo. Funguje jako posuvník stránky: Volvo je jezdec, silnice je dráha.
+   Volvo se dá chytit a táhnout, klik na silnici skočí na dané místo, cedule jsou sekce. */
+.road{position:fixed;z-index:20;top:84px;bottom:10px;right:4px;width:100px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.road__svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.r-shoulder{fill:none;stroke:rgba(0,0,0,.28);stroke-linecap:round;stroke-linejoin:round}
+.r-edge{fill:none;stroke:#A39A8D;stroke-linejoin:round}
+.r-asph{fill:none;stroke:#3A3834;stroke-linejoin:round;transition:stroke .2s}
+.r-dash{fill:none;stroke:#CFC7BB}
+.r-done{fill:none;stroke:#6E5034;stroke-linecap:butt;opacity:.55}
+.road:hover .r-asph{stroke:#43413C}
+.site{position:absolute;left:0;top:0;width:96px;height:96px;transform-origin:0 0;overflow:visible;pointer-events:none}
+.site .upper{transform-box:view-box;transform-origin:25px 60px;transform:rotate(-97deg)}
+.site .scoop{opacity:0}
+.road.is-loading .upper{animation:dig 1.9s var(--ease) 3}
+.road.is-loading .scoop{animation:scoop 1.9s linear 3}
+@keyframes dig{0%,16%{transform:rotate(-97deg)}46%,62%{transform:rotate(-28deg)}100%{transform:rotate(-97deg)}}
+@keyframes scoop{0%,12%{opacity:0}16%,56%{opacity:1}60%,100%{opacity:0}}
+.site .pile{transform-box:fill-box;transform-origin:50% 50%;transition:transform .5s var(--ease)}
+.truck{position:absolute;left:0;top:0;width:26px;height:60px;transform-origin:50% 50%;will-change:transform;cursor:grab;touch-action:none}
+.truck::before{content:"";position:absolute;inset:-10px -14px}
+.road.is-drag,.road.is-drag .truck{cursor:grabbing}
+.truck svg{display:block;width:100%;height:100%;overflow:visible;transition:filter .2s}
+.road:hover .truck svg,.road.is-drag .truck svg{filter:drop-shadow(0 0 3px rgba(245,193,0,.55))}
+.truck .lights{opacity:0;transition:opacity .15s}
+.road.is-reverse .truck .lights{opacity:1}
+.truck .load{transform-box:fill-box;transform-origin:50% 50%;transform:scale(var(--fill,0));transition:transform .5s var(--ease)}
+.truck .bed{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s var(--ease)}
+.road.is-tipping .truck .bed{transform:scaleY(1.08)}
+.road.is-dumped .truck .load{transform:scale(0)}
+.road.is-ready .truck svg{animation:idle .18s linear 6}
+@keyframes idle{50%{translate:0 .6px}}
+.mound{position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse at 40% 35%,#9A7650,#6E5034 72%);transform:scale(0);transition:transform .7s var(--ease) .3s}
+.road.is-dumped .mound{transform:scale(1)}
+.road.is-cleared .mound{transform:scale(0);opacity:0;transition:transform 1.2s var(--ease),opacity 1.2s}
+.signs{position:absolute;inset:0;pointer-events:none}
+.sign{position:absolute;transform:translateY(-50%);pointer-events:auto;cursor:pointer;background:var(--l0);color:var(--muted);border:1px solid var(--line-2);
+  font:600 12px/1 var(--font);padding:5px 7px;white-space:nowrap;text-decoration:none;display:flex;gap:6px;transition:border-color .2s,color .2s,background .2s}
+.sign::before{content:"";position:absolute;inset:-8px -6px}
+.sign i{font-style:normal;min-width:8px;text-align:center}
+.sign span{display:none}
+.sign.is-on span,.sign:hover span,.sign:focus-visible span,.road.is-drag .sign.is-on span{display:inline}
+.sign.is-on,.sign:hover{border-color:var(--accent);color:var(--text)}
+.sign.is-on i{color:var(--accent)}
+.sign.is-past{color:var(--text)}
+.sign::after{content:"";position:absolute;left:100%;top:50%;width:6px;height:1px;background:var(--line-2)}
+.road__tip{position:absolute;right:calc(100% + 4px);top:0;transform:translateY(-50%);pointer-events:none;background:var(--text);color:var(--l0);font:600 12.5px/1 var(--font);padding:6px 8px;white-space:nowrap;opacity:0;transition:opacity .15s}
+.road__tip.is-on{opacity:1}
+.road__tip::after{content:"";position:absolute;left:100%;top:50%;margin-top:-4px;border-left:5px solid var(--text);border-block:4px solid transparent}
+/* silnice nahrazuje posuvník prohlížeče (jen myš a počítač) */
+@media (min-width:760px) and (hover:hover) and (pointer:fine){
+  html.js{scrollbar-width:none}
+  html.js::-webkit-scrollbar{display:none}
+}
+@media (max-width:759px){
+  .road{top:78px;bottom:66px;right:0;width:44px;cursor:default}
+  .sign{padding:0;width:10px;height:10px;font-size:0}
+  .sign::before{inset:-10px -8px}
+  .sign span,.sign i{display:none!important}
+  .sign.is-on{background:var(--accent)}
+  .sign::after{width:3px}
+  .road__tip{font-size:13px;padding:7px 9px}
+}
+/* buldozer v patičce: přijede zleva, radlicí tlačí val hlíny, za sebou nechává srovnanou vrstvu a na konci zastaví */
+.dozer-band{position:relative;height:104px;overflow:hidden;border-bottom:1px solid var(--line);margin:-64px 0 56px;--dist:600px;--dur:4.2s}
+.dozer-band .ground{position:absolute;left:0;bottom:0;height:9px;width:calc(var(--dist) + 150px);background:linear-gradient(#7A5A3B,#5E4430);transform-origin:left;transform:scaleX(0);transition:transform var(--dur) cubic-bezier(.3,.05,.4,1) .2s}
+.dozer-band .ground::before{content:"";position:absolute;left:0;right:0;top:-2px;height:2px;background:repeating-linear-gradient(90deg,#8E6B48 0 10px,#6E5034 10px 16px)}
+.dz-rig{position:absolute;left:0;bottom:3px;width:260px;height:86px;transform:translateX(-270px);transition:transform var(--dur) cubic-bezier(.3,.05,.4,1) .2s}
+.dz-rig .dozer{position:absolute;left:0;bottom:0;width:190px;height:auto}
+.dz-berm{position:absolute;left:150px;bottom:2px;width:78px;height:42px;border-radius:55% 70% 0 0/100% 100% 0 0;background:radial-gradient(ellipse at 35% 30%,#A07B55,#7A5A3B 60%,#5E4430);transform-origin:0 100%;transform:scale(1);transition:transform var(--dur) cubic-bezier(.3,.05,.4,1) .2s}
+.dz-berm::before{content:"";position:absolute;inset:8px 12px auto auto;width:8px;height:6px;border-radius:50%;background:#6A4E33;box-shadow:-24px 10px 0 -1px #6A4E33,-12px 20px 0 -2px #A37E58}
+.dozer-band.in .ground{transform:scaleX(1)}
+.dozer-band.in .dz-rig{transform:translateX(var(--dist))}
+.dozer-band.in .dz-berm{transform:scale(.62,.5)}
+.dozer .grouser{stroke-dasharray:3.2 2.6}
+.dozer-band.in .dozer .grouser{animation:grouser .32s linear 12}
+@keyframes grouser{to{stroke-dashoffset:-5.8}}
+.dozer-band.in .dozer .dz-body{animation:dzbob .16s linear 24}
+@keyframes dzbob{50%{translate:0 .5px}}
+.dozer .dz-blade{transform-box:fill-box;transform-origin:0 100%;transition:transform .6s var(--ease)}
+.dozer-band.is-done .dozer .dz-blade{transform:translateY(-4px)}
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "GeneralContractor",
-    "name": "Zemní práce Urbánek",
-    "legalName": "Miroslav Urbánek",
-    "description": "Zemní a výkopové práce, demolice, pronájem kontejnerů na suť, terénní úpravy a výstavba cest na Velkobítešsku a Tišnovsku, po domluvě po celé ČR.",
-    "taxID": "07339364",
-    "telephone": "+420777310268",
-    "email": "zpurbanek@seznam.cz",
-    "url": "https://www.zemniprace-urbanek.cz/",
-    "image": "https://www.zemniprace-urbanek.cz/og-foto.jpg",
-    "priceRange": "$$",
-    "address": { "@type": "PostalAddress", "streetAddress": "Katov 87", "postalCode": "594 55", "addressLocality": "Katov", "addressCountry": "CZ" },
-    "geo": { "@type": "GeoCoordinates", "latitude": 49.3673, "longitude": 16.2276 },
-    "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" },
-    "areaServed": ["Velká Bíteš","Tišnov","Katov","Žďár nad Sázavou","Brno-venkov","Česká republika"],
-    "knowsAbout": ["zemní práce","výkopové práce","demolice","pronájem kontejnerů","terénní úpravy","výstavba cest","kamenné odláždění","propustky","betonáže a základy","betonové ploty"],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "3" },
-    "sameAs": ["https://www.instagram.com/zpurbanek"]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "Kolik stojí nacenění zakázky?", "acceptedAnswer": { "@type": "Answer", "text": "Nic. Přijedeme se podívat na místo a připravíme nezávaznou cenovou nabídku zdarma." } },
-      { "@type": "Question", "name": "Jak rychle přistavíte kontejner?", "acceptedAnswer": { "@type": "Answer", "text": "Termín přistavení domluvíme podle vás, často to stihneme hned v řádu hodin. K dispozici jsou velikosti 3, 5, 7 a 10 m³." } },
-      { "@type": "Question", "name": "V jaké oblasti pracujete?", "acceptedAnswer": { "@type": "Answer", "text": "Sídlíme v Katově a pracujeme hlavně na Velkobítešsku, Tišnovsku, Žďársku a na Brně-venkov. Po domluvě přijedeme kamkoli po celé ČR." } },
-      { "@type": "Question", "name": "Dovolám se i o víkendu nebo večer?", "acceptedAnswer": { "@type": "Answer", "text": "Ano. Telefon zvedáme kdykoli, i večer a o víkendu. Termín samotné práce pak domluvíme podle vás." } },
-      { "@type": "Question", "name": "Jste pojištění?", "acceptedAnswer": { "@type": "Answer", "text": "Ano, všechny práce provádíme s pojištěním odpovědnosti." } },
-      { "@type": "Question", "name": "Odvezete i zeminu a suť po výkopu nebo demolici?", "acceptedAnswer": { "@type": "Answer", "text": "Ano. Přebytečnou zeminu, suť i demoliční materiál odvezeme a zajistíme jejich ekologickou likvidaci nebo recyklaci." } }
-    ]
-  }
-  </script>
+/* Služby: rejstřík. Vlevo seznam, vpravo velká fotka dané služby. Klik na řádek ukáže, co přesně uděláme. */
+.svc{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.svc__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-2)}
+.svc__item{border-bottom:1px solid var(--line)}
+.svc__head{width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;text-align:left;background:none;border:0;color:var(--text);padding:18px 4px 18px 0;cursor:pointer;font:inherit}
+.svc__head h3{font-size:21px;transition:color .2s}
+.svc__head span{grid-column:1;color:var(--muted);font-size:15.5px}
+.svc__head i{grid-row:1/3;grid-column:2;align-self:center;width:14px;height:14px;position:relative}
+.svc__head i::before,.svc__head i::after{content:"";position:absolute;left:0;top:50%;width:14px;height:1.5px;background:var(--muted);transition:transform .3s var(--ease)}
+.svc__head i::after{transform:rotate(90deg)}
+.svc__item.is-on .svc__head i::after{transform:rotate(0)}
+.svc__item.is-on .svc__head h3,.svc__head:hover h3{color:var(--accent)}
+.svc__body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.svc__item.is-on .svc__body{grid-template-rows:1fr}
+.svc__body>div{overflow:hidden}
+.svc__body ul{list-style:none;margin:0;padding:0 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:5px 24px;font-size:15.5px}
+.svc__body li{position:relative;padding-left:16px}
+.svc__body li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--accent)}
+.svc__body .link{display:inline-block;margin:0 0 20px;font-size:15px}
+.svc__body img{display:none}
+.svc__photo{position:sticky;top:96px;margin:0}
+.svc__photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:opacity .25s}
+.svc__photo img.is-swap{opacity:0}
+.svc__photo figcaption{padding-top:10px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:10px}
+@media (max-width:860px){.svc{grid-template-columns:1fr}.svc__photo{display:none}.svc__body img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;margin:0 0 14px}.svc__body ul{grid-template-columns:1fr}}
+/* Pro obce: fakta, kde jsme pracovali, citace starosty */
+.obce{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;margin-top:clamp(56px,7vw,84px);padding-top:26px;border-top:1px solid var(--line-2)}
+.obce h3{font-size:21px;margin-bottom:12px}
+.obce ul{list-style:none;margin:0;padding:0;font-size:16px;color:var(--muted)}
+.obce li{position:relative;padding:0 0 6px 16px}
+.obce li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1px;background:var(--accent)}
+.obce b{color:var(--text);font-weight:600}
+@media (max-width:860px){.obce{grid-template-columns:1fr}}
+.who{margin:0 0 34px;color:var(--muted);max-width:70ch}
+.who b{color:var(--text);font-weight:600}
+/* Jak to probíhá */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-2);counter-reset:k}
+.steps li{padding:20px 22px 0 0;border-right:1px solid var(--line);margin-right:22px}
+.steps li:last-child{border-right:0;margin-right:0}
+.steps b{display:block;font-size:17px;margin-bottom:6px}
+.steps b::before{counter-increment:k;content:counter(k) ". ";color:var(--accent)}
+.steps p{margin:0;color:var(--muted);font-size:16px}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:24px 0}.steps li:nth-child(2){border-right:0;margin-right:0}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.steps li{border-right:0;margin-right:0;padding-top:16px}}
+.rating{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:0 0 26px;padding:16px 0;border-block:1px solid var(--line)}
+.rating b{font-size:22px}
+
+/* Realizace: vodorovný pás všech fotek. Na počítači jemně ujíždí při scrollu stránky, šipkami se projde celý,
+   na mobilu se táhne prstem. Kliknutím se fotka zvětší. */
+.hs-head{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:36px}
+.hs-head p{margin:0}
+.hint{font-size:14.5px;color:var(--muted)}
+.hint--mob{display:none}
+@media (max-width:759px){.hint--desk{display:none}.hint--mob{display:inline}}
+.hs-view{position:relative;overflow:hidden}
+.hs-track{display:flex;gap:18px;align-items:flex-start;padding-inline:max(24px,calc((100vw - 1180px)/2 + 24px)) 24px}
+.is-drift .hs-track{will-change:transform}
+.hs:not(.is-drift) .hs-track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.hs:not(.is-drift) .hs-track::-webkit-scrollbar{display:none}
+.work{flex:0 0 auto;width:clamp(240px,24vw,320px);margin:0;cursor:zoom-in;scroll-snap-align:start;scroll-margin-left:24px}
+.work--wide{width:clamp(427px,42.67vw,569px)}
+.work__img{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--surface)}
+.work--wide .work__img{aspect-ratio:4/3}
+.work img{width:100%;height:100%;object-fit:cover;filter:saturate(.9);transition:transform .7s var(--ease),filter .3s}
+@media (hover:hover) and (pointer:fine){.work:hover img{transform:scale(1.04);filter:none}}
+.work figcaption{display:flex;flex-direction:column;gap:2px;font-size:14.5px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line);margin-top:10px}
+.work figcaption b{color:var(--text);font-weight:600}
+.work figcaption span{font-size:13.5px}
+.work:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.hs-arrow{position:absolute;top:calc(50% - 20px);z-index:3;width:52px;height:52px;display:grid;place-items:center;translate:0 -50%;cursor:pointer;
+  color:var(--text);background:rgba(30,27,24,.82);border:1px solid var(--line-2);backdrop-filter:blur(6px);transition:background .2s,color .2s,border-color .2s,opacity .3s}
+.hs-arrow svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+.hs-arrow--prev{left:16px}.hs-arrow--next{right:calc(var(--rail) + 12px)}
+.hs-arrow:hover{background:var(--text);color:var(--l0);border-color:var(--text)}
+.hs-arrow:disabled{opacity:0;pointer-events:none}
+.hs-bar{height:2px;background:var(--line);margin-top:30px;overflow:hidden}
+.hs-bar span{display:block;height:100%;background:var(--text);transform-origin:0 50%;transform:scaleX(0)}
+@media (max-width:759px){.hs-arrow{display:none}.work{width:72vw}.work--wide{width:calc(72vw * 1.333)}}
+/* náhled fotky */
+.lb{position:fixed;inset:0;z-index:400;background:rgba(18,16,14,.95);display:grid;place-items:center;padding:64px 16px 96px;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.lb.open{opacity:1;visibility:visible;transition-delay:0s}
+.lb img{max-width:min(92vw,1100px);max-height:78vh;object-fit:contain}
+.lb__cap{position:absolute;bottom:28px;left:0;right:0;text-align:center;color:var(--muted);font-size:15px;padding:0 80px}
+.lb__cap b{color:var(--text);font-weight:600}
+.lb button{position:absolute;width:50px;height:50px;display:grid;place-items:center;cursor:pointer;background:transparent;color:var(--text);border:1px solid var(--line-2);transition:background .2s,color .2s}
+.lb button:hover{background:var(--text);color:var(--l0)}
+.lb button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+.lb__close{top:16px;right:16px}.lb__prev{left:16px;top:50%;translate:0 -50%}.lb__next{right:16px;top:50%;translate:0 -50%}
+@media (max-width:759px){.lb__prev,.lb__next{top:auto;bottom:16px;translate:none}.lb__cap{bottom:80px;padding:0 16px}}
+
+/* Před a po */
+.ba{margin-bottom:clamp(64px,8vw,100px)}
+.ba__head{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;align-items:end;margin-bottom:28px}
+.ba__head .lead{margin:0}
+.ba__pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ba__pair figure{position:relative;margin:0}
+.ba__pair img{width:100%;aspect-ratio:4/4.4;object-fit:cover;display:block}
+.ba__pair figcaption{padding-top:10px;font-size:14.5px;color:var(--muted)}
+.ba__tag{position:absolute;left:0;top:0;z-index:1;background:var(--l0);color:var(--text);font-weight:650;font-size:14px;padding:7px 12px;border:1px solid var(--line-2)}
+.ba__tag--po{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+@media (max-width:760px){.ba__head{grid-template-columns:1fr}.ba__pair{grid-template-columns:1fr}}
+/* Žlutý pruh jako „Proč my“ na původním webu: firemní žlutá přes celou šířku, černý text, zvýrazněné slovo v černém štítku */
+.band{--c:var(--accent);color:var(--accent-ink)}
+.band__eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:13px;font-weight:650;letter-spacing:.14em;text-transform:uppercase}
+.band__eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.band h2{font-size:clamp(34px,4.4vw,64px);max-width:20ch}
+.hl{background:var(--accent-ink);color:var(--accent);padding:0 .14em;border-radius:var(--radius);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.band__list{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(30,27,24,.28)}
+.band__list li{padding:22px 24px 4px 0;margin-right:24px;border-right:1px solid rgba(30,27,24,.28);font-size:16px;color:#3A3220}
+.band__list li:last-child{border-right:0;margin-right:0}
+.band__list b{display:block;font-size:21px;font-weight:700;font-stretch:108%;color:var(--accent-ink);margin-bottom:6px}
+.band__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:40px}
+.btn--ink{background:var(--accent-ink);color:var(--accent)}
+.btn--ink:hover{background:#000}
+.band .link{color:var(--accent-ink);text-decoration-color:rgba(30,27,24,.45)}
+.band .link:hover{text-decoration-color:var(--accent-ink)}
+.band :focus-visible{outline-color:var(--accent-ink)}
+@media (max-width:760px){.band__list{grid-template-columns:1fr}.band__list li{border-right:0;margin-right:0;border-bottom:1px solid rgba(30,27,24,.28);padding:16px 0}.band__list li:last-child{border-bottom:0}}
+
+/* O nás */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.portrait{margin:0;aspect-ratio:4/5;border:1px dashed var(--line-2);display:grid;place-items:center;text-align:center;padding:28px;background:rgba(0,0,0,.12)}
+.portrait p{margin:0;color:var(--muted);font-size:15px;max-width:30ch}
+.portrait b{display:block;color:var(--text);font-size:17px;margin-bottom:8px}
+.portrait--photo{aspect-ratio:auto;border:0;padding:0;display:block;background:none;position:sticky;top:96px}
+.portrait--photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.portrait--photo figcaption{padding-top:10px;font-size:14px;color:var(--muted)}
+.about blockquote{margin:0 0 28px;font-size:clamp(22px,2.2vw,28px);line-height:1.35;font-weight:500;font-stretch:104%}
+.about dl{display:grid;grid-template-columns:150px 1fr;margin:30px 0 0;border-top:1px solid var(--line)}
+.about dt,.about dd{padding:13px 0;border-bottom:1px solid var(--line);margin:0;font-size:16px}
+.about dt{color:var(--muted)}
+@media (max-width:860px){.about{grid-template-columns:1fr}.portrait{aspect-ratio:4/3}}
+
+
+/* Kontakt + krátký formulář */
+.kontakt{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.kinfo{margin:30px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.kinfo li{padding:14px 0;border-bottom:1px solid var(--line)}
+.kinfo small{display:block;color:var(--muted);font-size:13.5px}
+.kinfo a,.kinfo b{font-weight:600;font-size:19px;text-decoration:none}
+.tabule{background:#E9E4DC;color:#1E1B18;padding:32px;display:grid;gap:20px;max-width:560px}
+.tabule h3{font-size:24px;font-stretch:112%}
+.fld label{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
+.fld input,.fld textarea{display:block;width:100%;font:400 17px/1.45 var(--font);color:#1E1B18;background:#fff;border:1px solid #8F8576;border-radius:var(--radius);padding:13px 14px}
+.fld textarea{resize:vertical;min-height:96px}
+.fld ::placeholder{color:#6B6157;opacity:1}
+.fld input:focus,.fld textarea:focus{outline:2px solid #1E1B18;outline-offset:0}
+.fld [aria-invalid=true]{border-color:#B42318}
+.err{display:block;color:#A81E14;font-size:14.5px;margin-top:5px}.err:empty{display:none}
+.tabule .btn{justify-content:center;font-size:17px;padding:18px 22px}
+.tab-note{margin:0;font-size:14px;color:#5E554B}
+@media (max-width:960px){.kontakt{grid-template-columns:1fr;gap:40px}}
+@media (max-width:560px){.tabule{padding:24px 18px}}
+
+/* Patička */
+.footer{background:var(--dark);color:var(--muted);padding:64px 0 40px;font-size:15px;border-top:1px solid var(--line)}
+.footer__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.footer h4{margin:0 0 10px;color:var(--text);font-size:15px;font-weight:650}
+.footer ul{list-style:none;margin:0;padding:0;line-height:2}
+.footer a{text-decoration:none}.footer a:hover{color:var(--text)}
+.footer__bottom{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--faint)}
+@media (max-width:760px){.footer__grid{grid-template-columns:1fr}}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:none;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.mbar a{padding:16px;text-align:center;font-weight:600;text-decoration:none}
+.mbar a:first-child{background:var(--accent);color:var(--accent-ink)}.mbar a:last-child{background:var(--dark);color:var(--text)}
+@media (max-width:760px){.mbar{display:grid}body{padding-bottom:56px}}
+/* Najíždění částí při scrollu, převzaté z původního webu. Atribut data-reveal přidává ab.js, bez skriptu je vše hned vidět. */
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+[data-reveal=scale]{transform:scale(.94)}
+[data-reveal].in{opacity:1;transform:none}
+/* úvod najede hned po načtení */
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.hero__grid>div>*{animation:rise .9s var(--ease) backwards}
+.hero__grid .lead{animation-delay:.12s}.hero__cta{animation-delay:.24s!important}.facts{animation-delay:.36s!important}
+@media print{[data-reveal]{opacity:1!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-
-<!-- Ikony (Lucide, stroke 1.8) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
-  <symbol id="i-shovel" viewBox="0 0 24 24"><path d="M2 22v-5l5-5 5 5-5 5z"/><path d="M9.5 14.5 16 8"/><path d="m17 2 5 5-.5.5a3.53 3.53 0 0 1-5 0 3.53 3.53 0 0 1 0-5L17 2"/></symbol>
-  <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></symbol>
-  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 8h18l-2 12H5L3 8z"/><path d="M2 5h20v3H2z"/><path d="M9 8v12M15 8v12"/></symbol>
-  <symbol id="i-road" viewBox="0 0 24 24"><path d="M4 21 9 3M20 21 15 3M12 5v2M12 11v2M12 17v2"/></symbol>
-  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
-  <symbol id="i-hill" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
-  <symbol id="i-arch" viewBox="0 0 24 24"><path d="M2 20h20"/><path d="M4 20v-6a8 8 0 0 1 16 0v6"/><path d="M9 20v-5a3 3 0 0 1 6 0v5"/><path d="M4.6 10.5l4.7 2.3M19.4 10.5l-4.7 2.3M12 6v6"/></symbol>
-  <symbol id="i-slab" viewBox="0 0 24 24"><path d="M2 17 7 9h15l-5 8z"/><path d="M2 17v3h15v-3M17 20l5-8v-3"/><path d="M9.5 9 7 17M14.5 9 12 17M4.5 13h15"/></symbol>
-  <symbol id="i-fence" viewBox="0 0 24 24"><path d="M2 21h20"/><path d="M4 21V5h3v16M17 21V5h3v16"/><path d="M7 8h10M7 12.5h10M7 17h10"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-  <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.53 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.53 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
-  <symbol id="i-insta" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" fill="#F5C100"/><path d="M20 17V34a12 12 0 0 0 24 0V17" fill="none" stroke="#1E1B18" stroke-width="7"/></symbol>
+  <symbol id="c1" viewBox="0 0 1440 24" preserveAspectRatio="none"><path d="M0 13C150 9 260 17 430 14S760 5 930 9 1230 19 1440 11V24H0Z"/></symbol>
+  <symbol id="c2" viewBox="0 0 1440 24" preserveAspectRatio="none"><path d="M0 9C200 15 380 6 560 10S900 18 1080 12 1330 6 1440 14V24H0Z"/></symbol>
 </svg>
 
-<div class="progress" id="progress"></div>
-
-<!-- ═══ HLAVIČKA ═══ -->
 <header class="header" id="header">
   <div class="wrap header__in">
-    <a href="#top" class="logo" aria-label="Zemní práce Urbánek – úvod">
-      <span class="logo__mark">U</span>
-      <span class="logo__txt"><small>Zemní práce</small><strong>Urbánek</strong></span>
-    </a>
-    <nav class="nav" aria-label="Hlavní menu">
-      <a href="#sluzby">Služby</a>
-      <a href="#kontejnery">Kontejnery</a>
-      <a href="#realizace">Realizace</a>
-      <a href="#o-nas">O nás</a>
-      <a href="#faq">Otázky</a>
-    </nav>
-    <a href="tel:+420777310268" class="header__phone"><svg class="i"><use href="#i-phone"/></svg>777 310 268</a>
-    <a href="#kontakt" class="btn btn--primary" data-src="hlavicka">Nezávazná poptávka</a>
-    <button class="burger" id="burger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+    <a href="#top" class="logo" aria-label="Zemní práce Urbánek, úvod"><svg aria-hidden="true"><use href="#logo"/></svg><span><b>Urbánek</b><small>zemní práce, Katov</small></span></a>
+    <nav class="nav" aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="#realizace">Realizace</a><a href="#o-nas">O&nbsp;nás</a></nav>
+    <a class="header__tel" href="tel:+420777310268">777&nbsp;310&nbsp;268</a>
+    <a class="btn btn--accent" href="#kontakt">Poptávka</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
 </header>
-<nav class="mnav" id="mnav" aria-label="Mobilní menu">
-  <a href="#sluzby">Služby</a>
-  <a href="#kontejnery">Kontejnery</a>
-  <a href="#realizace">Realizace</a>
-  <a href="#o-nas">O nás</a>
-  <a href="#faq">Časté otázky</a>
-  <a href="#kontakt">Kontakt</a>
-  <a href="tel:+420777310268" class="btn btn--primary"><svg class="i"><use href="#i-phone"/></svg>+420 777 310 268</a>
-</nav>
+<nav class="mnav" id="mnav" aria-label="Mobilní menu"><a href="#sluzby">Služby</a><a href="#realizace">Realizace</a><a href="#o-nas">O&nbsp;nás</a><a href="#kontakt">Poptávka</a></nav>
 
-<main id="top">
-
-<!-- ═══ HERO ═══ -->
-<section class="hero" id="hero">
-  <div class="blob blob--1" data-parallax="-0.12"></div>
-  <div class="blob blob--2" data-parallax="0.1"></div>
-  <div class="wrap hero__grid">
-    <div>
-      <div class="hero__badge"><span class="dot"></span>Místní firma · Katov, Velká Bíteš, Tišnov</div>
-      <h1>
-        <span class="line-mask"><span>Zemní práce</span></span>
-        <span class="line-mask"><span>bez <span class="scrib">starostí.<svg class="scribble" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 14 C 60 4, 120 6, 170 10 S 260 16, 296 6"/></svg></span></span></span>
-      </h1>
-      <p class="hero__sub">Potřebujete <span class="typed" id="typed">výkop pro základy</span>? Zavolejte, přijedeme se podívat a nacenění máte zdarma. Vlastní bagry, nakladače i nákladní auta.</p>
-      <div class="hero__cta">
-        <a href="tel:+420777310268" class="btn btn--dark"><svg class="i"><use href="#i-phone"/></svg>Zavolat 777 310 268</a>
-        <a href="#kontakt" class="btn btn--primary" data-src="hero">Chci nacenit zakázku<svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="hero__proof">
-        <a href="https://maps.app.goo.gl/3jWvGLGp5su4tinu6" target="_blank" rel="noopener"><span class="stars">★★★★★</span><span><b>5,0</b> na Googlu</span></a>
-        <span><b>15+ let</b> v oboru</span>
-        <span><b>Po domluvě</b> celá ČR</span>
-      </div>
-    </div>
-
-    <div class="hero__visual" data-reveal="scale">
-      <div class="photo-frame" id="tilt">
-        <img src="img/01-hero-volvo-sklapec-snih-1024.webp" srcset="img/01-hero-volvo-sklapec-snih-768.webp 768w, img/01-hero-volvo-sklapec-snih-1024.webp 1024w" sizes="(max-width: 900px) 92vw, 46vw"
-             width="1024" height="768" alt="Nákladní vůz Volvo a bagr na stavbě v zimě" fetchpriority="high" decoding="async" data-parallax-img="0.06" />
-      </div>
-      <div class="chip chip--a floaty">
-        <span class="chip__ic"><svg class="i"><use href="#i-coins"/></svg></span>
-        <span><b>Zdarma</b>prohlídka a nacenění</span>
-      </div>
-      <div class="chip chip--b floaty">
-        <span class="chip__ic"><svg class="i"><use href="#i-box"/></svg></span>
-        <span><b>3–10 m³</b>kontejnery na suť</span>
-      </div>
-    </div>
+<!-- Silnice s Volvem (kreslí ji script dole podle výšky okna) -->
+<div class="road" id="road">
+  <svg class="road__svg" id="roadSvg" aria-hidden="true">
+    <path class="r-shoulder"/><path class="r-edge"/><path class="r-asph"/><path class="r-done"/><path class="r-dash"/>
+  </svg>
+  <svg class="site" id="site" viewBox="0 0 96 96" aria-hidden="true">
+    <!-- staveniště: hromada hlíny a minibagr shora -->
+    <g class="pile" id="pile"><ellipse cx="20" cy="20" rx="17" ry="13" fill="#6E5034"/><ellipse cx="17" cy="16" rx="9" ry="6" fill="#8E6B48"/><ellipse cx="25" cy="24" rx="5" ry="3" fill="#7D5D3E"/></g>
+    <rect x="12" y="46" width="7" height="29" rx="2" fill="#2A2C30"/><rect x="31" y="46" width="7" height="29" rx="2" fill="#2A2C30"/>
+    <g fill="#55585E"><rect x="13" y="49" width="5" height="1.4"/><rect x="13" y="54" width="5" height="1.4"/><rect x="13" y="59" width="5" height="1.4"/><rect x="13" y="64" width="5" height="1.4"/><rect x="13" y="69" width="5" height="1.4"/><rect x="32" y="49" width="5" height="1.4"/><rect x="32" y="54" width="5" height="1.4"/><rect x="32" y="59" width="5" height="1.4"/><rect x="32" y="64" width="5" height="1.4"/><rect x="32" y="69" width="5" height="1.4"/></g>
+    <g class="upper">
+      <circle cx="25" cy="60" r="12" fill="#E2AE00"/>
+      <rect x="13" y="50" width="20" height="20" rx="4" fill="#F5C100"/>
+      <rect x="15" y="52" width="9" height="9" rx="1.5" fill="#2A2C30"/><rect x="16" y="53" width="7" height="3" fill="#5B6E8C"/>
+      <rect x="8" y="53" width="6" height="14" rx="2" fill="#C99700"/>
+      <rect x="29" y="57" width="33" height="6" rx="2" fill="#E2AE00"/><rect x="40" y="58.5" width="10" height="3" rx="1" fill="#C99700"/>
+      <rect x="60" y="55" width="7" height="10" rx="1.5" fill="#3A3D42"/>
+      <ellipse class="scoop" cx="64" cy="60" rx="3.6" ry="4.4" fill="#8E6B48"/>
+    </g>
+  </svg>
+  <div class="mound" id="mound" aria-hidden="true"></div>
+  <div class="truck" id="truck" aria-hidden="true">
+    <svg viewBox="-2 0 30 60">
+      <!-- Volvo FM sklápěč shora, kabina dole = jede dolů. Kola, rám, korba s žebry, kabina se střešními majáky a zrcátky. -->
+      <defs>
+        <linearGradient id="vCab" x1="0" x2="1"><stop offset="0" stop-color="#163F92"/><stop offset=".5" stop-color="#2459C2"/><stop offset="1" stop-color="#163F92"/></linearGradient>
+        <linearGradient id="vBed" x1="0" x2="1"><stop offset="0" stop-color="#8E96A0"/><stop offset=".5" stop-color="#B7BEC6"/><stop offset="1" stop-color="#8E96A0"/></linearGradient>
+      </defs>
+      <g fill="#141414">
+        <rect x="-1.6" y="5.5" width="3.4" height="7.4" rx="1.2"/><rect x="24.2" y="5.5" width="3.4" height="7.4" rx="1.2"/>
+        <rect x="-1.6" y="14.2" width="3.4" height="7.4" rx="1.2"/><rect x="24.2" y="14.2" width="3.4" height="7.4" rx="1.2"/>
+        <rect x="-1.6" y="45.6" width="3.4" height="7.6" rx="1.2"/><rect x="24.2" y="45.6" width="3.4" height="7.6" rx="1.2"/>
+      </g>
+      <g stroke="#333" stroke-width=".5"><path d="M-1.6 7.5h3.4M-1.6 9.5h3.4M-1.6 11.4h3.4M24.2 7.5h3.4M24.2 9.5h3.4M24.2 11.4h3.4M-1.6 16.2h3.4M-1.6 18.2h3.4M-1.6 20.1h3.4M24.2 16.2h3.4M24.2 18.2h3.4M24.2 20.1h3.4M-1.6 47.6h3.4M-1.6 49.5h3.4M-1.6 51.4h3.4M24.2 47.6h3.4M24.2 49.5h3.4M24.2 51.4h3.4"/></g>
+      <rect x="7.5" y="2" width="11" height="40" fill="#24262A"/>
+      <g class="lights"><rect x="1.5" y="-1.4" width="5" height="2" rx=".8" fill="#FFF3D6"/><rect x="19.5" y="-1.4" width="5" height="2" rx=".8" fill="#FFF3D6"/></g>
+      <g class="bed">
+        <rect x=".6" y=".8" width="24.8" height="38.4" rx="1.4" fill="url(#vBed)"/>
+        <rect x=".6" y=".4" width="24.8" height="2.2" rx=".8" fill="#7D858F"/>
+        <rect x=".6" y="36.6" width="24.8" height="3" rx=".6" fill="#7D858F"/>
+        <rect x="2.6" y="3" width="20.8" height="33.4" rx=".6" fill="#4E3A28"/>
+        <g class="load">
+          <path d="M3.2 6.5C5 3.6 9 3.2 13 3.4s8.2.4 9.9 3.3v26.8c-1.7 2.6-5.9 2.6-9.9 2.6s-8.1 0-9.8-2.6Z" fill="#7A5A3B"/>
+          <ellipse cx="11.5" cy="14" rx="6.4" ry="7.6" fill="#94704E"/><ellipse cx="15.5" cy="26" rx="5" ry="6" fill="#896744"/>
+          <circle cx="8" cy="22" r="1.1" fill="#6A4E33"/><circle cx="18" cy="11" r=".9" fill="#6A4E33"/><circle cx="12" cy="31" r="1" fill="#A37E58"/>
+        </g>
+        <path d="M.6 9.5h2M.6 17.5h2M.6 25.5h2M.6 33h2M23.4 9.5h2M23.4 17.5h2M23.4 25.5h2M23.4 33h2" stroke="#6E7680" stroke-width=".9"/>
+      </g>
+      <rect x="9" y="39.4" width="8" height="2" fill="#1B1C1F"/>
+      <path d="M2.4 44c0-2 1.2-3.2 3.2-3.2h14.8c2 0 3.2 1.2 3.2 3.2v12.4c0 1.4-1 2.2-2.4 2.2H4.8c-1.4 0-2.4-.8-2.4-2.2Z" fill="url(#vCab)"/>
+      <rect x="3.8" y="42.2" width="18.4" height="10" rx="1.6" fill="#2A63D0"/>
+      <rect x="4.6" y="41.6" width="16.8" height="1.8" rx=".8" fill="#0F2C6B"/>
+      <rect x="5.4" y="43.4" width="3" height="1.3" rx=".5" fill="#FFA21F"/><rect x="17.6" y="43.4" width="3" height="1.3" rx=".5" fill="#FFA21F"/>
+      <rect x="9.4" y="43.5" width="7.2" height="1.1" rx=".5" fill="#E8EDF5" opacity=".75"/>
+      <path d="M3.6 53.2h18.8l-.8 3.4H4.4Z" fill="#0B1733"/>
+      <path d="M5.2 53.8h6l-1 2.2H5.8Z" fill="#8FB4FF" opacity=".35"/>
+      <rect x="3.2" y="57.6" width="19.6" height="1.6" rx=".6" fill="#1A1B1E"/>
+      <rect x="4" y="57.9" width="2.8" height=".9" rx=".3" fill="#FFF3D6"/><rect x="19.2" y="57.9" width="2.8" height=".9" rx=".3" fill="#FFF3D6"/>
+      <rect x="-1.4" y="49.4" width="3.6" height="1" fill="#1A1B1E"/><rect x="23.8" y="49.4" width="3.6" height="1" fill="#1A1B1E"/>
+      <rect x="-2" y="48.6" width="1.6" height="3.2" rx=".5" fill="#0F2C6B"/><rect x="26.4" y="48.6" width="1.6" height="3.2" rx=".5" fill="#0F2C6B"/>
+    </svg>
   </div>
-</section>
-
-<!-- ═══ MARQUEE ═══ -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__item">Výkopy základů <i>●</i> Inženýrské sítě <i>●</i> Demolice <i>●</i> Kontejnery 3–10 m³ <i>●</i> Terénní úpravy <i>●</i> Příjezdové cesty <i>●</i> Dovoz štěrku a písku <i>●</i> Jímky a drenáže <i>●</i> Kamenné odláždění <i>●</i> Propustky <i>●</i> Betonáže a základy <i>●</i> Betonové ploty <i>●</i></div>
-    <div class="marquee__item">Výkopy základů <i>●</i> Inženýrské sítě <i>●</i> Demolice <i>●</i> Kontejnery 3–10 m³ <i>●</i> Terénní úpravy <i>●</i> Příjezdové cesty <i>●</i> Dovoz štěrku a písku <i>●</i> Jímky a drenáže <i>●</i> Kamenné odláždění <i>●</i> Propustky <i>●</i> Betonáže a základy <i>●</i> Betonové ploty <i>●</i></div>
-  </div>
+  <nav class="signs" id="signs" aria-label="Kde na stránce jste"></nav>
+  <div class="road__tip" id="roadTip" aria-hidden="true"></div>
 </div>
 
-<!-- ═══ SLUŽBY ═══ -->
-<section class="section" id="sluzby">
-  <div class="wrap">
-    <div class="sec-head sec-head--split">
-      <div data-reveal>
-        <div class="eyebrow">Co pro vás uděláme</div>
-        <h2>Od prvního výkopu<br>po <span class="accent-w">odvoz suti</span>.</h2>
-      </div>
-      <p class="lead" data-reveal>Jedna parta, vlastní technika a žádné přehazování mezi firmami. Zemní práce, bourání, materiál i kontejnery zařídíme sami.</p>
-    </div>
-
-    <div class="services" data-stagger>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-shovel"/></svg></div>
-        <h3>Zemní a výkopové práce</h3>
-        <p>Výkopy pro rodinné domy, haly i inženýrské sítě. Přesně, rychle a s odvozem zeminy.</p>
-        <ul class="ticks">
-          <li>Základy RD a průmyslových hal</li>
-          <li>Vodovod, kanalizace, plyn</li>
-          <li>Studny, jímky, rekultivace</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Zemní a výkopové práce" data-src="sluzby">Poptat výkop <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-hammer"/></svg></div>
-        <h3>Demolice a bourání</h3>
-        <p>Strojní i ruční demolice od stodoly po průmyslový objekt, včetně úklidu a odvozu.</p>
-        <ul class="ticks">
-          <li>Rodinné domy, ploty, zdi, základy</li>
-          <li>Třídění a recyklace materiálu</li>
-          <li>Kompletní likvidace objektu</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Demolice a bourání" data-src="sluzby">Poptat demolici <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-box"/></svg></div>
-        <h3>Kontejnery na suť</h3>
-        <p>Přistavíme v termínu, na kterém se domluvíme. Na stavbu, rekonstrukci i jednorázový úklid.</p>
-        <ul class="ticks">
-          <li>Velikosti 3, 5, 7 a 10 m³</li>
-          <li>Suť, zemina, stavební odpad</li>
-          <li>Ekologická likvidace</li>
-        </ul>
-        <a href="#kontejnery" class="card__link">Vybrat velikost <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-road"/></svg></div>
-        <h3>Cesty a zpevněné plochy</h3>
-        <p>Příjezdové cesty k domu, dvory, parkovací plochy i zemědělské a lesní cesty.</p>
-        <ul class="ticks">
-          <li>Asfaltové i štěrkové povrchy</li>
-          <li>Podklady pod dlažbu</li>
-          <li>Rekonstrukce stávajících cest</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Výstavba cest a zpevněných ploch" data-src="sluzby">Poptat cestu <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-truck"/></svg></div>
-        <h3>Dovoz sypkých materiálů</h3>
-        <p>Štěrk, písek, kamenivo i zeminu přivezeme až na stavbu.</p>
-        <ul class="ticks">
-          <li>Štěrk, kamenivo, drť</li>
-          <li>Recyklát a výplňový materiál</li>
-          <li>Zemina, kůra, substráty</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Dovoz sypkých materiálů" data-src="sluzby">Objednat materiál <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-hill"/></svg></div>
-        <h3>Terénní úpravy</h3>
-        <p>Srovnáme pozemek, vymodelujeme zahradu a připravíme plochu pro stavbu.</p>
-        <ul class="ticks">
-          <li>Svahy, terasy, srovnání terénu</li>
-          <li>Odvodnění a drenáže</li>
-          <li>Výkopy pro bazény a jezírka</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Terénní úpravy" data-src="sluzby">Poptat úpravy <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-arch"/></svg></div>
-        <h3>Kamenné odláždění a propustky</h3>
-        <p>Příkopy, svahy a čela propustků z lomového kamene. Odvodnění, které vydrží roky.</p>
-        <ul class="ticks">
-          <li>Odláždění příkopů a svahů</li>
-          <li>Kamenná čela propustků</li>
-          <li>Propustky pod cestou a sjezdy</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Kamenné odláždění a propustky" data-src="sluzby">Poptat odláždění <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-slab"/></svg></div>
-        <h3>Betonáže a základy</h3>
-        <p>Základové desky a pasy pod domy, garáže i přístavby. Výkop, výztuž i betonáž od jedné party.</p>
-        <ul class="ticks">
-          <li>Základové desky s výztuží</li>
-          <li>Základové pasy a patky</li>
-          <li>Štěrkový podsyp a hutnění</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Betonáže a základy" data-src="sluzby">Poptat betonáž <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-      <article class="card">
-        <span class="card__corners"><i></i></span>
-        <div class="card__ic"><svg><use href="#i-fence"/></svg></div>
-        <h3>Betonové ploty</h3>
-        <p>Postavíme betonový plot a uklidíme okolí, aby zahrada byla hned k použití.</p>
-        <ul class="ticks">
-          <li>Betonové plotové systémy</li>
-          <li>Výkop a betonáž patek</li>
-          <li>Dorovnání terénu kolem plotu</li>
-        </ul>
-        <a href="#kontakt" class="card__link" data-service="Betonové ploty" data-src="sluzby">Poptat plot <svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ KONTEJNERY ═══ -->
-<section class="section section--surface" id="kontejnery">
-  <div class="wrap cont">
-    <div data-reveal>
-      <div class="eyebrow">Pronájem kontejnerů</div>
-      <h2>Jaký kontejner <span class="accent-w">potřebujete?</span></h2>
-      <p class="lead">Vyberte velikost a termín přistavení domluvíme podle vás. Nevíte si rady? Zavolejte, poradíme.</p>
-
-      <div class="sizes" role="tablist" aria-label="Velikost kontejneru">
-        <button class="size" role="tab" aria-selected="false" data-size="3">3<small>m³</small></button>
-        <button class="size" role="tab" aria-selected="true" data-size="5">5<small>m³</small></button>
-        <button class="size" role="tab" aria-selected="false" data-size="7">7<small>m³</small></button>
-        <button class="size" role="tab" aria-selected="false" data-size="10">10<small>m³</small></button>
-      </div>
-
-      <div class="cont__info" role="tabpanel">
-        <div class="cont__fade" id="contFade">
-          <h3 id="contTitle">Kontejner 5 m³</h3>
-          <p id="contText">Rekonstrukce bytu nebo koupelny, vyklízení sklepa či půdy, menší bourací práce.</p>
-          <a href="#kontakt" class="btn btn--dark" id="contBtn" data-service="Kontejner 5 m³" data-src="kontejnery">Objednat kontejner 5 m³<svg class="i arr"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-      <p class="note">Doporučení jsou orientační. Těžká suť a zemina mají limit hmotnosti, rádi poradíme po telefonu.</p>
-    </div>
-
-    <div class="cont__visual" data-reveal="scale" aria-hidden="true">
-      <div class="cont__label"><span id="contLabel">5</span><small> m³</small></div>
-      <!-- Kontejnery (abroll) kreslí script.js – každá velikost ve skutečném poměru -->
-      <svg class="cont__svg" id="contSvg" viewBox="0 0 420 290">
-        <defs>
-          <pattern id="rw" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-            <rect width="6" height="12" fill="#D62828"/><rect x="6" width="6" height="12" fill="#fff"/>
-          </pattern>
-        </defs>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ ČÍSLA ═══ -->
-<section class="section section--yellow">
-  <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <div class="eyebrow">Proč my</div>
-      <h2>Místní firma, která <span class="accent-w">zvedá telefon.</span></h2>
-    </div>
-    <div class="stats" data-stagger>
-      <div class="stat"><div class="stat__num"><span data-count="15">15</span>+</div><p>let zkušeností se zemními pracemi</p></div>
-      <div class="stat"><div class="stat__num"><span data-count="4">4</span></div><p>velikosti kontejnerů od 3 do 10 m³</p></div>
-      <div class="stat"><div class="stat__num">ČR</div><p>po domluvě přijedeme kamkoli</p></div>
-      <div class="stat"><div class="stat__num"><span data-count="5" data-decimals="1">5,0</span><small>★</small></div><p>hodnocení na Googlu</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ O NÁS ═══ -->
-<section class="section" id="o-nas">
-  <div class="wrap about">
+<main id="top">
+<section class="hero" data-km="Úvod" style="--c:var(--l0)">
+  <figure class="hero-photo">
+      <img src="img/n07-volvo-podvalnik-1080.webp" srcset="img/n07-volvo-podvalnik.webp 720w, img/n07-volvo-podvalnik-1080.webp 1080w" sizes="100vw" width="1080" height="1440" alt="Modrý nákladní vůz Volvo FM a podvalník s bagrem" fetchpriority="high" />
+      <figcaption><b>Volvo&nbsp;FM a&nbsp;podvalník</b>, technika přijede s&nbsp;námi</figcaption>
+    </figure>
+  <div class="wrap hero__grid">
     <div>
-      <div class="eyebrow" data-reveal>O nás</div>
-      <p class="words" id="words">Jsme <span class="k">místní firma z Katova</span>. Přes patnáct let kopeme, bouráme a stavíme cesty na Velkobítešsku a Tišnovsku, po domluvě i jinde v ČR. Máme <span class="k">vlastní bagry, nakladače i nákladní auta</span>, takže nečekáme na nikoho dalšího. Přijedeme, poradíme, naceníme zdarma a práci <span class="k">dotáhneme do konce</span>, včetně úklidu.</p>
-
-      <div class="benefits" data-stagger>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-clock"/></svg></span><div><h4>Vždy se dovoláte</h4><p>Telefon zvedáme kdykoli, i o víkendu. Termín práce domluvíme podle vás.</p></div></div>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-wrench"/></svg></span><div><h4>Vlastní technika</h4><p>Bagry, nakladače a nákladní auta máme vlastní.</p></div></div>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-users"/></svg></span><div><h4>Zkušená parta</h4><p>Přes 15 let v oboru a stovky dokončených zakázek.</p></div></div>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-coins"/></svg></span><div><h4>Férové ceny</h4><p>Jasné nacenění bez skrytých poplatků. Konzultace zdarma.</p></div></div>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-shield"/></svg></span><div><h4>Pojištění odpovědnosti</h4><p>Každou zakázku děláme pojištěnou, máte jistotu.</p></div></div>
-        <div class="benefit"><span class="benefit__ic"><svg><use href="#i-pin"/></svg></span><div><h4>Kousek od vás</h4><p>Velká Bíteš, Tišnov, Žďársko i Brno-venkov.</p></div></div>
+      <h1>Výkopy pro domy, sítě a&nbsp;jímky. <span>Na Bítešsku a&nbsp;Tišnovsku.</span></h1>
+      <p class="lead">Pro domácnosti, obce i&nbsp;firmy, vlastními bagry z&nbsp;Katova. Po domluvě jezdíme po celé ČR. Přijedeme, změříme a&nbsp;nacenění máte zdarma.</p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" href="tel:+420777310268"><svg><use href="#i-phone"/></svg>Zavolat 777&nbsp;310&nbsp;268</a>
+        <a class="btn btn--line" href="#kontakt">Popsat zakázku</a>
       </div>
-    </div>
-
-    <div>
-      <div class="about__photos">
-        <figure data-reveal="scale"><img src="img/02-pickup-urbanek-stavba.webp" width="768" height="1024" alt="Firemní pickup Zemní práce Urbánek na stavbě" loading="lazy" decoding="async" /></figure>
-        <figure data-reveal><img src="img/11.webp" width="720" height="960" alt="Detail uloženého kanalizačního potrubí ve výkopu" loading="lazy" decoding="async" /></figure>
-        <figure data-reveal><img src="img/5.webp" width="723" height="960" alt="Srovnaný pozemek po výkopových pracích" loading="lazy" decoding="async" /></figure>
-      </div>
-      <div class="about__sign" data-reveal>
-        <span class="logo__mark">U</span>
-        <span><b>Miroslav Urbánek</b>majitel, Katov 87</span>
+      <div class="facts">
+        <div><b>40+&nbsp;realizací</b><a href="#realizace">fotky ze zakázek</a></div>
+        <div><b>15+&nbsp;let</b>v&nbsp;zemních pracích</div>
+        <div><b>Kdykoli</b>i&nbsp;večer a&nbsp;o&nbsp;víkendu</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ REALIZACE ═══ -->
-<section class="section section--alt hscroll" id="realizace">
-  <div class="hscroll__sticky">
-    <div class="wrap">
-      <div class="sec-head sec-head--split" style="margin-bottom:40px">
-        <div data-reveal>
-          <div class="eyebrow">Realizace</div>
-          <h2>Práce, za kterou <span class="accent-w">ručíme</span>.</h2>
-        </div>
-        <span class="hint" data-reveal>Šipkami projdete všechny fotky, kliknutím je zvětšíte</span>
+<section class="layer l1" id="sluzby" data-km="Služby">
+  <svg class="contour" aria-hidden="true"><use href="#c1"/></svg>
+  <div class="wrap">
+    <div class="sec-head"><h2>Co děláme</h2><p class="lead">Bagr, odvoz i&nbsp;materiál od jedné party. Nemusíte nic shánět zvlášť.</p></div>
+    <p class="who">Pracujeme pro <b>domácnosti</b> (výkop pro dům, bazén nebo přípojku), <b>obce</b> (sítě, cesty, propustky, veřejné plochy) i <b>firmy</b> (haly, areály, demolice). Když tu svou zakázku nenajdete, zavolejte a&nbsp;řekneme vám to rovnou.</p>
+    <div class="svc">
+      <ul class="svc__list" id="svcList">
+      <li class="svc__item is-on" data-img="img/17.webp" data-cap="Bagr při výkopu u rodinných domů">
+        <button class="svc__head" type="button" aria-expanded="true" aria-controls="svc-0"><h3>Výkopy</h3><span>Základy, bazény, jímky a&nbsp;studny</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-0"><div><img src="img/17.webp" alt="Bagr při výkopu u rodinných domů" loading="lazy" width="720" height="960"><ul><li>základy domů, garáží a&nbsp;hal</li><li>bazény, jezírka a&nbsp;nádrže</li><li>jímky a&nbsp;studny</li><li>rekultivace a&nbsp;úpravy po stavbě</li></ul><a class="link" href="#kontakt" data-service="Zemní a výkopové práce">Poptat: výkop</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n14-sachta-kanalizace.webp" data-cap="Osazení kanalizační šachty v obci">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-1"><h3>Přípojky a&nbsp;sítě</h3><span>Voda, kanalizace a&nbsp;plyn od rýhy po zásyp</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-1"><div><img src="img/n14-sachta-kanalizace.webp" alt="Osazení kanalizační šachty v obci" loading="lazy" width="720" height="960"><ul><li>vodovod, kanalizace a&nbsp;plyn</li><li>uložení potrubí do lože</li><li>osazení šachet a&nbsp;jímek</li><li>zásyp, hutnění a&nbsp;obnova povrchu</li></ul><a class="link" href="#kontakt" data-service="Přípojky a inženýrské sítě">Poptat: přípojky a&nbsp;sítě</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/08-bourani-hydraulicke-kladivo.webp" data-cap="Bourání hydraulickým kladivem">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-2"><h3>Demolice</h3><span>Od stodoly po průmyslový objekt</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-2"><div><img src="img/08-bourani-hydraulicke-kladivo.webp" alt="Bourání hydraulickým kladivem" loading="lazy" width="720" height="960"><ul><li>domy, stodoly, ploty a&nbsp;zdi</li><li>bourání základů hydraulickým kladivem</li><li>třídění a&nbsp;recyklace materiálu</li><li>odvoz suti a&nbsp;likvidace objektu</li></ul><a class="link" href="#kontakt" data-service="Demolice a bourání">Poptat: demolice</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n12-nova-mistni-komunikace.webp" data-cap="Nová místní komunikace s obrubníky">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-3"><h3>Cesty, obrubníky a&nbsp;asfalt</h3><span>Příjezdy, dvory i&nbsp;místní komunikace</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-3"><div><img src="img/n12-nova-mistni-komunikace.webp" alt="Nová místní komunikace s obrubníky" loading="lazy" width="720" height="960"><ul><li>osazení obrubníků</li><li>asfaltové i&nbsp;štěrkové povrchy</li><li>vybourání starého asfaltu</li><li>podklady pod dlažbu a&nbsp;dlažba</li></ul><a class="link" href="#kontakt" data-service="Výstavba cest a zpevněných ploch">Poptat: cesty, obrubníky a&nbsp;asfalt</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n15-odlazdeni-koryta-u-mostu.webp" data-cap="Odláždění koryta a svahů u mostu">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-4"><h3>Odláždění a&nbsp;propustky</h3><span>Koryta, příkopy a&nbsp;okolí mostů z&nbsp;kamene</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-4"><div><img src="img/n15-odlazdeni-koryta-u-mostu.webp" alt="Odláždění koryta a svahů u mostu" loading="lazy" width="720" height="960"><ul><li>odláždění koryt, příkopů a&nbsp;svahů</li><li>kamenná čela propustků</li><li>propustky pod cestou a&nbsp;sjezdy</li><li>odláždění pod mosty</li></ul><a class="link" href="#kontakt" data-service="Kamenné odláždění a propustky">Poptat: odláždění a&nbsp;propustky</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n22-terenni-upravy-dumper.webp" data-cap="Terénní úpravy bagrem a dumperem">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-5"><h3>Terénní úpravy</h3><span>Srovnání pozemku, parky a&nbsp;veřejné plochy</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-5"><div><img src="img/n22-terenni-upravy-dumper.webp" alt="Terénní úpravy bagrem a dumperem" loading="lazy" width="720" height="960"><ul><li>svahy, terasy, srovnání terénu</li><li>odvodnění a&nbsp;drenáže</li><li>parky a&nbsp;veřejné plochy</li><li>vyčištění zarostlého pozemku</li></ul><a class="link" href="#kontakt" data-service="Terénní úpravy">Poptat: terénní úpravy</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n11-zulove-schody-zidka.webp" data-cap="Schodiště a kamenná zídka s krycí deskou">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-6"><h3>Betonáže, zdi a&nbsp;schody</h3><span>Desky, opěrné zdi, schodiště a&nbsp;ploty</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-6"><div><img src="img/n11-zulove-schody-zidka.webp" alt="Schodiště a kamenná zídka s krycí deskou" loading="lazy" width="720" height="960"><ul><li>základové desky s&nbsp;výztuží, pasy a&nbsp;patky</li><li>opěrné zdi z&nbsp;betonových bloků</li><li>schodiště a&nbsp;zídky</li><li>betonové ploty</li></ul><a class="link" href="#kontakt" data-service="Betonáže a základy">Poptat: betonáže, zdi a&nbsp;schody</a></div></div>
+      </li>
+      <li class="svc__item" data-img="img/n13-preprava-nakladace.webp" data-cap="Přeprava nakladače na podvalníku">
+        <button class="svc__head" type="button" aria-expanded="false" aria-controls="svc-7"><h3>Dovoz materiálu a&nbsp;přeprava</h3><span>Štěrk, písek, zemina i&nbsp;stroje</span><i aria-hidden="true"></i></button>
+        <div class="svc__body" id="svc-7"><div><img src="img/n13-preprava-nakladace.webp" alt="Přeprava nakladače na podvalníku" loading="lazy" width="720" height="960"><ul><li>štěrk, kamenivo a&nbsp;drť</li><li>písek, recyklát a&nbsp;zemina</li><li>kůra a&nbsp;substráty</li><li>přeprava strojů podvalníkem</li></ul><a class="link" href="#kontakt" data-service="Dovoz sypkých materiálů">Poptat: dovoz materiálu a&nbsp;přeprava</a></div></div>
+      </li>
+      </ul>
+      <figure class="svc__photo" aria-hidden="true"><img id="svcImg" src="img/17.webp" alt="" width="720" height="960"><figcaption id="svcCap">Bagr při výkopu u&nbsp;rodinných domů</figcaption></figure>
+    </div>
+    <div class="obce">
+      <div>
+        <h3>Pro obce</h3>
+        <ul>
+          <li>Fakturujeme na IČO&nbsp;07339364.</li>
+          <li>Pojištění odpovědnosti u&nbsp;každé zakázky.</li>
+          <li>Nacenění zdarma, po prohlídce na místě.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pro stavební firmy</h3>
+        <ul>
+          <li>Pracujeme i&nbsp;jako subdodavatel pro větší stavební firmy.</li>
+          <li><b>Eurovia</b>: propustky a&nbsp;kamenické práce</li>
+          <li><b>Mitrenga</b>: cyklostezky a&nbsp;mosty</li>
+        </ul>
       </div>
     </div>
-    <div class="hscroll__view">
-    <button class="hs-arrow hs-arrow--prev" id="hsPrev" aria-label="Předchozí fotky" disabled><svg class="i"><use href="#i-left"/></svg></button>
-    <button class="hs-arrow hs-arrow--next" id="hsNext" aria-label="Další fotky"><svg class="i"><use href="#i-right"/></svg></button>
-    <div class="hscroll__track" id="track">
-      <figure class="work" tabindex="0"><img src="img/03-vykop-ryha-inzenyrske-site.webp" width="768" height="1024" alt="Výkop rýhy pro inženýrské sítě s nakladačem" loading="lazy" decoding="async" /><figcaption><span>Výkopové práce</span>Rýha pro inženýrské sítě</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/04-lesni-cesta-bagr.webp" width="768" height="1024" alt="Úprava lesní cesty bagrem" loading="lazy" decoding="async" /><figcaption><span>Zemní práce / cesty</span>Úprava lesní cesty</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/05-ulozeni-potrubi-vyztuz.webp" width="768" height="1024" alt="Uložení potrubí s výztuží do výkopu" loading="lazy" decoding="async" /><figcaption><span>Kanalizace a přípojky</span>Uložení potrubí s výztuží</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/06-hutneni-zasypu.webp" width="768" height="1024" alt="Hutnění zásypu výkopu vibračním pěchem" loading="lazy" decoding="async" /><figcaption><span>Výkopové práce</span>Hutnění zásypu výkopu</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/07-hloubeni-nadrze-rybnik.webp" width="768" height="1024" alt="Hloubení nádrže dvěma bagry" loading="lazy" decoding="async" /><figcaption><span>Zemní práce / vodní plochy</span>Hloubení nádrže</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/08-bourani-hydraulicke-kladivo.webp" width="768" height="1024" alt="Bourání hydraulickým kladivem, pohled z kabiny" loading="lazy" decoding="async" /><figcaption><span>Demolice</span>Bourání hydraulickým kladivem</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/09-kamenne-odlazdeni-prikopu.webp" width="768" height="1024" alt="Příkop odlážděný lomovým kamenem" loading="lazy" decoding="async" /><figcaption><span>Kamenné odláždění</span>Příkop z lomového kamene</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/10-kamenne-celo-propustku.webp" width="768" height="1024" alt="Kamenné čelo propustku s trubním výustěním" loading="lazy" decoding="async" /><figcaption><span>Kamenné odláždění / propustky</span>Kamenné čelo propustku</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/11-propustek-pod-silnici.webp" width="768" height="1024" alt="Hotový kamenný propustek pod silnicí" loading="lazy" decoding="async" /><figcaption><span>Propustky</span>Propustek pod silnicí</figcaption></figure>
-      <figure class="work work--wide" tabindex="0"><img src="img/12-betonova-deska-vyztuz.webp" width="1024" height="768" alt="Betonáž základové desky s ocelovou výztuží" loading="lazy" decoding="async" /><figcaption><span>Betonáže a základy</span>Základová deska s výztuží</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/13-betonovy-plot-hotovo.webp" width="768" height="1024" alt="Hotový betonový plot s úpravou zahrady" loading="lazy" decoding="async" /><figcaption><span>Ploty</span>Betonový plot s úpravou zahrady</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/14-terenni-upravy-park-cesty.webp" width="768" height="1024" alt="Terénní úpravy parku s novými cestami" loading="lazy" decoding="async" /><figcaption><span>Terénní úpravy</span>Nové cesty v parku</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/15-preprava-techniky-podvalnik.webp" width="768" height="1024" alt="Přeprava bagrů na podvalníku" loading="lazy" decoding="async" /><figcaption><span>Doprava / technika</span>Přeprava bagrů na podvalníku</figcaption></figure>
-      <figure class="work work--wide" tabindex="0"><img src="img/17.webp" width="960" height="720" alt="Bagr při zemních pracích u rodinných domů" loading="lazy" decoding="async" /><figcaption><span>Výkopové práce</span>Zemní práce u rodinných domů</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/9.webp" width="723" height="960" alt="Výkop pro kanalizaci pásovým bagrem" loading="lazy" decoding="async" /><figcaption><span>Inženýrské sítě</span>Výkop pro kanalizaci</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/10.webp" width="720" height="960" alt="Pokládka kanalizačního potrubí do výkopu" loading="lazy" decoding="async" /><figcaption><span>Inženýrské sítě</span>Pokládka kanalizačního potrubí</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/13.webp" width="723" height="960" alt="Pokládka asfaltové cesty" loading="lazy" decoding="async" /><figcaption><span>Výstavba cest</span>Nová asfaltová cesta</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/16.webp" width="723" height="960" alt="Dokončená zámková dlažba na ulici v obci" loading="lazy" decoding="async" /><figcaption><span>Zpevněné plochy</span>Dokončená dlažba v obci</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/4.webp" width="723" height="960" alt="Pásový bagr při úpravě svahu" loading="lazy" decoding="async" /><figcaption><span>Terénní úpravy</span>Úprava svahu a odvodnění</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/12.webp" width="723" height="960" alt="Osazení betonové jímky do výkopu" loading="lazy" decoding="async" /><figcaption><span>Jímky</span>Osazení betonové jímky</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/1.webp" width="723" height="960" alt="Pokládka geotextilie a fólie při stavbě umělého jezírka v obci Křoví" loading="lazy" decoding="async" /><figcaption><span>Umělé jezírko</span>Stavba jezírka v obci Křoví</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/15.webp" width="720" height="960" alt="Betonové schody osazené do terénu" loading="lazy" decoding="async" /><figcaption><span>Zpevněné plochy</span>Osazení betonových schodů</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/14.webp" width="723" height="960" alt="Hutnění podkladu komunikace v obci" loading="lazy" decoding="async" /><figcaption><span>Komunikace</span>Hutnění podkladu</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/8.webp" width="723" height="960" alt="Výkop pro inženýrské sítě se štěrkovým ložem" loading="lazy" decoding="async" /><figcaption><span>Inženýrské sítě</span>Výkop se štěrkovým ložem</figcaption></figure>
-      <figure class="work" tabindex="0"><img src="img/2.webp" width="723" height="960" alt="Navezený štěrk a terénní úpravy pozemku" loading="lazy" decoding="async" /><figcaption><span>Dovoz materiálu</span>Navezený štěrk na pozemku</figcaption></figure>
-    </div>
-    </div>
-    <div class="wrap"><div class="hscroll__bar"><span id="hbar"></span></div></div>
-  </div>
-</section>
-
-<!-- ═══ POSTUP ═══ -->
-<section class="section">
-  <div class="wrap process">
-    <div class="process__head" data-reveal>
-      <div class="eyebrow">Jak to probíhá</div>
-      <h2>Čtyři kroky<br>a <span class="accent-w">máte hotovo</span>.</h2>
-      <p class="lead" style="margin-bottom:28px">Žádné papírování navíc. Domluvíme se po telefonu a zbytek zařídíme my.</p>
-      <a href="#kontakt" class="btn btn--primary" data-src="postup">Začít poptávkou<svg class="i arr"><use href="#i-arrow"/></svg></a>
-    </div>
-    <ol class="steps" id="steps" style="list-style:none">
-      <li class="step"><span class="step__n">1</span><h3>Zavoláte nebo napíšete</h3><p>Telefon, WhatsApp, e-mail nebo formulář. Jak je vám to nejpohodlnější.</p></li>
-      <li class="step"><span class="step__n">2</span><h3>Prohlídka a nacenění zdarma</h3><p>Přijedeme se podívat na místo a připravíme přesnou nabídku. Nezávazně.</p></li>
-      <li class="step"><span class="step__n">3</span><h3>Domluvíme termín</h3><p>Vybereme termín, který vám sedí, a připravíme techniku i materiál.</p></li>
-      <li class="step"><span class="step__n">4</span><h3>Práce a předání</h3><p>Uděláme to rychle, čistě a pořádně. Po sobě uklidíme a předáme hotové dílo.</p></li>
+    <h2 style="margin:clamp(64px,8vw,100px) 0 28px">Jak to probíhá</h2>
+    <ol class="steps">
+      <li><b>Zavoláte nebo napíšete</b><p>Telefon, WhatsApp, e-mail nebo formulář dole. Stačí pár slov a&nbsp;fotka místa.</p></li>
+      <li><b>Přijedeme se podívat</b><p>Prohlédneme místo, změříme a&nbsp;připravíme nabídku. Prohlídka i&nbsp;nacenění jsou zdarma.</p></li>
+      <li><b>Domluvíme termín</b><p>Vybereme termín, který vám sedí, a&nbsp;připravíme techniku i&nbsp;materiál.</p></li>
+      <li><b>Uděláme práci a&nbsp;uklidíme</b><p>Přebytečnou zeminu a&nbsp;suť odvezeme a&nbsp;místo vám předáme hotové.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- ═══ RECENZE ═══ -->
-<section class="section section--surface" id="recenze">
-  <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <div class="eyebrow">Recenze</div>
-      <h2>Co říkají <span class="accent-w">zákazníci</span>.</h2>
+<section class="layer l2 hs" id="realizace" data-km="Realizace">
+  <svg class="contour contour--flip" aria-hidden="true"><use href="#c2"/></svg>
+  <div class="wrap ba">
+    <div class="ba__head"><h2>Před a&nbsp;po</h2><p class="lead">Nové obrubníky a&nbsp;potom hotový asfalt ve stejné ulici ve Vratislávce.</p></div>
+    <div class="ba__pair">
+      <figure><span class="ba__tag">Před</span><img src="img/n04-pred-obrubniky-1080.webp" srcset="img/n04-pred-obrubniky.webp 720w, img/n04-pred-obrubniky-1080.webp 1080w" sizes="(max-width:760px) 100vw, 40vw" width="1080" height="1440" loading="lazy" alt="Ulice ve Vratislávce s čerstvě osazenými obrubníky a minibagrem, před asfaltováním"><figcaption>Osazené obrubníky, podklad před asfaltem</figcaption></figure>
+      <figure><span class="ba__tag ba__tag--po">Po</span><img src="img/n02-po-novy-asfalt-obrubniky-1080.webp" srcset="img/n02-po-novy-asfalt-obrubniky.webp 720w, img/n02-po-novy-asfalt-obrubniky-1080.webp 1080w" sizes="(max-width:760px) 100vw, 40vw" width="1080" height="1440" loading="lazy" alt="Stejná ulice ve Vratislávce s novým asfaltem a obrubníky"><figcaption>Hotová ulice s&nbsp;novým asfaltem</figcaption></figure>
     </div>
-    <div class="reviews">
-      <div class="score" data-reveal="scale">
-        <div>
-          <div class="score__big">5,0</div>
-          <div class="stars">★★★★★</div>
-        </div>
-        <p>Plné hodnocení od všech zákazníků, kteří nás na Googlu ohodnotili.</p>
-        <a href="https://maps.app.goo.gl/3jWvGLGp5su4tinu6" target="_blank" rel="noopener" class="btn btn--black">Recenze na Googlu<svg class="i arr"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="rev-list" data-stagger>
-        <div class="rev"><span class="rev__av">M</span><div><div class="rev__name">Michal Kopečný</div><div class="rev__meta">Místní průvodce · Google</div></div><span class="stars">★★★★★</span></div>
-        <div class="rev"><span class="rev__av">J</span><div><div class="rev__name">Jana Lundová</div><div class="rev__meta">Google</div></div><span class="stars">★★★★★</span></div>
-        <div class="rev"><span class="rev__av">P</span><div><div class="rev__name">Petr Homolka</div><div class="rev__meta">Místní průvodce · Google</div></div><span class="stars">★★★★★</span></div>
-      </div>
+  </div>
+  <div class="wrap hs-head">
+    <div><h2>Co máme za sebou</h2><p class="lead" style="margin-top:14px">Sítě, cesty, mosty, zdi, schody a&nbsp;demolice. Všechno jsou fotky z&nbsp;našich zakázek.</p></div>
+    <p class="hint">40&nbsp;fotek. <span class="hint--desk">Šipkami projdete všechny, kliknutím fotku zvětšíte.</span><span class="hint--mob">Posuňte prstem do strany, klepnutím fotku zvětšíte.</span></p>
+  </div>
+  <div class="hs-view">
+    <button class="hs-arrow hs-arrow--prev" id="hsPrev" type="button" aria-label="Předchozí fotky" disabled><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="hs-arrow hs-arrow--next" id="hsNext" type="button" aria-label="Další fotky"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="hs-track" id="track">
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Odláždění koryta a svahů u mostu"><span class="work__img"><img src="img/n15-odlazdeni-koryta-u-mostu.webp" width="720" height="960" alt="Odláždění koryta a svahů u mostu" loading="lazy" decoding="async"></span><figcaption><b>Odláždění koryta a&nbsp;svahů u&nbsp;mostu</b><span>Kamenné odláždění</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Rýha pro inženýrské sítě"><span class="work__img"><img src="img/03-vykop-ryha-inzenyrske-site.webp" width="768" height="1024" alt="Výkop rýhy pro inženýrské sítě s nakladačem" loading="lazy" decoding="async"></span><figcaption><b>Rýha pro inženýrské sítě</b><span>Výkopové práce</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Nová místní komunikace"><span class="work__img"><img src="img/n12-nova-mistni-komunikace.webp" width="720" height="960" alt="Nová místní komunikace" loading="lazy" decoding="async"></span><figcaption><b>Nová místní komunikace</b><span>Cesty a&nbsp;asfalt</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Uložení potrubí s výztuží"><span class="work__img"><img src="img/05-ulozeni-potrubi-vyztuz.webp" width="768" height="1024" alt="Uložení potrubí s výztuží do výkopu" loading="lazy" decoding="async"></span><figcaption><b>Uložení potrubí s&nbsp;výztuží</b><span>Kanalizace a&nbsp;přípojky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Opěrná zeď z betonových bloků"><span class="work__img"><img src="img/n03-operna-zed-betonove-bloky.webp" width="720" height="960" alt="Opěrná zeď z betonových bloků" loading="lazy" decoding="async"></span><figcaption><b>Opěrná zeď z&nbsp;betonových bloků</b><span>Zdi a&nbsp;betonáže</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Hloubení nádrže"><span class="work__img"><img src="img/07-hloubeni-nadrze-rybnik.webp" width="768" height="1024" alt="Hloubení nádrže dvěma bagry" loading="lazy" decoding="async"></span><figcaption><b>Hloubení nádrže</b><span>Zemní práce, vodní plochy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Osazení kanalizační šachty"><span class="work__img"><img src="img/n14-sachta-kanalizace.webp" width="720" height="960" alt="Osazení kanalizační šachty" loading="lazy" decoding="async"></span><figcaption><b>Osazení kanalizační šachty</b><span>Inženýrské sítě</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Bourání hydraulickým kladivem"><span class="work__img"><img src="img/08-bourani-hydraulicke-kladivo.webp" width="768" height="1024" alt="Bourání hydraulickým kladivem, pohled z kabiny" loading="lazy" decoding="async"></span><figcaption><b>Bourání hydraulickým kladivem</b><span>Demolice</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Schodiště a zídka s krycí deskou"><span class="work__img"><img src="img/n11-zulove-schody-zidka.webp" width="720" height="960" alt="Schodiště a zídka s krycí deskou" loading="lazy" decoding="async"></span><figcaption><b>Schodiště a&nbsp;zídka s&nbsp;krycí deskou</b><span>Schody a&nbsp;zídky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Příkop z lomového kamene"><span class="work__img"><img src="img/09-kamenne-odlazdeni-prikopu.webp" width="768" height="1024" alt="Příkop odlážděný lomovým kamenem" loading="lazy" decoding="async"></span><figcaption><b>Příkop z&nbsp;lomového kamene</b><span>Kamenné odláždění</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Terénní úpravy bagrem a dumperem"><span class="work__img"><img src="img/n22-terenni-upravy-dumper.webp" width="720" height="960" alt="Terénní úpravy bagrem a dumperem" loading="lazy" decoding="async"></span><figcaption><b>Terénní úpravy bagrem a&nbsp;dumperem</b><span>Terénní úpravy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Kamenné čelo propustku"><span class="work__img"><img src="img/10-kamenne-celo-propustku.webp" width="768" height="1024" alt="Kamenné čelo propustku s trubním výustěním" loading="lazy" decoding="async"></span><figcaption><b>Kamenné čelo propustku</b><span>Kamenné odláždění, propustky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Osazení betonové jímky"><span class="work__img"><img src="img/n01-osazeni-betonove-jimky.webp" width="720" height="960" alt="Osazení betonové jímky" loading="lazy" decoding="async"></span><figcaption><b>Osazení betonové jímky</b><span>Jímky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Propustek pod silnicí"><span class="work__img"><img src="img/11-propustek-pod-silnici.webp" width="768" height="1024" alt="Hotový kamenný propustek pod silnicí" loading="lazy" decoding="async"></span><figcaption><b>Propustek pod silnicí</b><span>Propustky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Osazení obrubníků v obci"><span class="work__img"><img src="img/n09-osazeni-obrubniku.webp" width="720" height="960" alt="Osazení obrubníků v obci" loading="lazy" decoding="async"></span><figcaption><b>Osazení obrubníků v&nbsp;obci</b><span>Cesty a&nbsp;obrubníky</span></figcaption></figure>
+      <figure class="work work--wide" tabindex="0" role="button" aria-label="Zvětšit: Základová deska s výztuží"><span class="work__img"><img src="img/12-betonova-deska-vyztuz.webp" width="1024" height="768" alt="Betonáž základové desky s ocelovou výztuží" loading="lazy" decoding="async"></span><figcaption><b>Základová deska s&nbsp;výztuží</b><span>Betonáže a&nbsp;základy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Terénní úpravy parku"><span class="work__img"><img src="img/n05-terenni-upravy-park.webp" width="720" height="960" alt="Terénní úpravy parku" loading="lazy" decoding="async"></span><figcaption><b>Terénní úpravy parku</b><span>Veřejné plochy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Betonový plot s úpravou zahrady"><span class="work__img"><img src="img/13-betonovy-plot-hotovo.webp" width="768" height="1024" alt="Hotový betonový plot s úpravou zahrady" loading="lazy" decoding="async"></span><figcaption><b>Betonový plot s&nbsp;úpravou zahrady</b><span>Ploty</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Odláždění pod mostem"><span class="work__img"><img src="img/n19-odlazdeni-pod-mostem.webp" width="720" height="960" alt="Odláždění pod mostem" loading="lazy" decoding="async"></span><figcaption><b>Odláždění pod mostem</b><span>Kamenné odláždění</span></figcaption></figure>
+      <figure class="work work--wide" tabindex="0" role="button" aria-label="Zvětšit: Zemní práce u rodinných domů"><span class="work__img"><img src="img/17.webp" width="960" height="720" alt="Bagr při zemních pracích u rodinných domů" loading="lazy" decoding="async"></span><figcaption><b>Zemní práce u&nbsp;rodinných domů</b><span>Výkopové práce</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Odvoz zeminy ze sklepa pásovým dumperem"><span class="work__img"><img src="img/n17-prace-ve-sklepe.webp" width="720" height="960" alt="Odvoz zeminy ze sklepa pásovým dumperem" loading="lazy" decoding="async"></span><figcaption><b>Odvoz zeminy ze sklepa pásovým dumperem</b><span>Úzké prostory</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Výkop pro kanalizaci"><span class="work__img"><img src="img/9.webp" width="723" height="960" alt="Výkop pro kanalizaci pásovým bagrem" loading="lazy" decoding="async"></span><figcaption><b>Výkop pro kanalizaci</b><span>Inženýrské sítě</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Vybourání starého asfaltu"><span class="work__img"><img src="img/n28-vybourani-asfaltu.webp" width="720" height="960" alt="Vybourání starého asfaltu" loading="lazy" decoding="async"></span><figcaption><b>Vybourání starého asfaltu</b><span>Cesty a&nbsp;asfalt</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Pokládka kanalizačního potrubí"><span class="work__img"><img src="img/10.webp" width="720" height="960" alt="Pokládka kanalizačního potrubí do výkopu" loading="lazy" decoding="async"></span><figcaption><b>Pokládka kanalizačního potrubí</b><span>Inženýrské sítě</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Nové schodiště u silnice"><span class="work__img"><img src="img/n30-schodiste-zidky.webp" width="720" height="960" alt="Nové schodiště u silnice" loading="lazy" decoding="async"></span><figcaption><b>Nové schodiště u&nbsp;silnice</b><span>Schody a&nbsp;zídky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Nová asfaltová cesta"><span class="work__img"><img src="img/13.webp" width="723" height="960" alt="Pokládka asfaltové cesty" loading="lazy" decoding="async"></span><figcaption><b>Nová asfaltová cesta</b><span>Výstavba cest</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Odvodňovací žlab a schody"><span class="work__img"><img src="img/n29-schody-odvodneni.webp" width="720" height="960" alt="Odvodňovací žlab a schody" loading="lazy" decoding="async"></span><figcaption><b>Odvodňovací žlab a&nbsp;schody</b><span>Odvodnění</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Dokončená dlažba v obci"><span class="work__img"><img src="img/16.webp" width="723" height="960" alt="Dokončená zámková dlažba na ulici v obci" loading="lazy" decoding="async"></span><figcaption><b>Dokončená dlažba v&nbsp;obci</b><span>Zpevněné plochy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Dovoz betonové nádrže"><span class="work__img"><img src="img/n18-dovoz-betonove-nadrze.webp" width="720" height="960" alt="Dovoz betonové nádrže" loading="lazy" decoding="async"></span><figcaption><b>Dovoz betonové nádrže</b><span>Doprava</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Úprava svahu a odvodnění"><span class="work__img"><img src="img/4.webp" width="723" height="960" alt="Pásový bagr při úpravě svahu" loading="lazy" decoding="async"></span><figcaption><b>Úprava svahu a&nbsp;odvodnění</b><span>Terénní úpravy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Přeprava nakladače na podvalníku"><span class="work__img"><img src="img/n13-preprava-nakladace.webp" width="720" height="960" alt="Přeprava nakladače na podvalníku" loading="lazy" decoding="async"></span><figcaption><b>Přeprava nakladače na podvalníku</b><span>Doprava a&nbsp;technika</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Osazení betonové jímky"><span class="work__img"><img src="img/12.webp" width="723" height="960" alt="Osazení betonové jímky do výkopu" loading="lazy" decoding="async"></span><figcaption><b>Osazení betonové jímky</b><span>Jímky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Minibagr a dumper na pozemku"><span class="work__img"><img src="img/n16-dumper-minibagr.webp" width="720" height="960" alt="Minibagr a dumper na pozemku" loading="lazy" decoding="async"></span><figcaption><b>Minibagr a&nbsp;dumper na pozemku</b><span>Terénní úpravy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Stavba jezírka v obci Křoví"><span class="work__img"><img src="img/1.webp" width="723" height="960" alt="Pokládka geotextilie a fólie při stavbě umělého jezírka v obci Křoví" loading="lazy" decoding="async"></span><figcaption><b>Stavba jezírka v&nbsp;obci Křoví</b><span>Umělé jezírko</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Vyčištění pozemku bagrem"><span class="work__img"><img src="img/n20-cisteni-pozemku.webp" width="720" height="960" alt="Vyčištění pozemku bagrem" loading="lazy" decoding="async"></span><figcaption><b>Vyčištění pozemku bagrem</b><span>Terénní úpravy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Osazení betonových schodů"><span class="work__img"><img src="img/15.webp" width="720" height="960" alt="Betonové schody osazené do terénu" loading="lazy" decoding="async"></span><figcaption><b>Osazení betonových schodů</b><span>Zpevněné plochy</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Úprava okolí mostu"><span class="work__img"><img src="img/n06-uprava-okoli-mostu.webp" width="720" height="960" alt="Úprava okolí mostu" loading="lazy" decoding="async"></span><figcaption><b>Úprava okolí mostu</b><span>Komunikace</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Hutnění podkladu"><span class="work__img"><img src="img/14.webp" width="723" height="960" alt="Hutnění podkladu komunikace v obci" loading="lazy" decoding="async"></span><figcaption><b>Hutnění podkladu</b><span>Komunikace</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Kamenná zídka s krycí deskou"><span class="work__img"><img src="img/n26-kamenna-zidka.webp" width="720" height="960" alt="Kamenná zídka s krycí deskou" loading="lazy" decoding="async"></span><figcaption><b>Kamenná zídka s&nbsp;krycí deskou</b><span>Schody a&nbsp;zídky</span></figcaption></figure>
+      <figure class="work" tabindex="0" role="button" aria-label="Zvětšit: Výkop se štěrkovým ložem"><span class="work__img"><img src="img/8.webp" width="723" height="960" alt="Výkop pro inženýrské sítě se štěrkovým ložem" loading="lazy" decoding="async"></span><figcaption><b>Výkop se štěrkovým ložem</b><span>Inženýrské sítě</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap"><div class="hs-bar"><span id="hbar"></span></div></div>
+</section>
+
+<section class="layer band" aria-labelledby="band-h">
+  <svg class="contour" aria-hidden="true"><use href="#c1"/></svg>
+  <div class="wrap">
+    <p class="band__eyebrow">Proč my</p>
+    <h2 id="band-h">Místní firma, která <span class="hl">zvedá telefon.</span></h2>
+    <ul class="band__list">
+      <li><b>I&nbsp;večer a&nbsp;o&nbsp;víkendu</b>Zavolejte kdykoli, termín práce pak domluvíme podle vás.</li>
+      <li><b>Vlastní technika</b>Bagry, nakladače i&nbsp;nákladní auta máme svoje, takže na nikoho nečekáme.</li>
+      <li><b>Nacenění zdarma</b>Přijedeme, prohlédneme místo, změříme a&nbsp;připravíme nabídku.</li>
+    </ul>
+    <div class="band__cta"><a class="btn btn--ink" href="tel:+420777310268"><svg><use href="#i-phone"/></svg>Zavolat 777&nbsp;310&nbsp;268</a><a class="link" href="#kontakt">nebo popište zakázku</a></div>
+  </div>
+</section>
+
+<section class="layer l4" id="o-nas" data-km="O nás">
+  <svg class="contour contour--flip" aria-hidden="true"><use href="#c1"/></svg>
+  <div class="wrap about">
+    <figure class="portrait portrait--photo"><img src="img/01-hero-volvo-sklapec-snih-1024.webp" srcset="img/01-hero-volvo-sklapec-snih-768.webp 768w, img/01-hero-volvo-sklapec-snih-1024.webp 1024w" sizes="(max-width:860px) 100vw, 40vw" width="1024" height="768" loading="lazy" alt="Modré nákladní Volvo se sklápěcí korbou v zimě"><figcaption>Naše Volvo v&nbsp;zimě</figcaption></figure>
+    <div>
+      <h2 style="margin-bottom:26px">Kdo k&nbsp;vám přijede</h2>
+      <p class="rating"><b>5,0</b><span class="muted">na Googlu ze 3&nbsp;hodnocení</span><a class="link" href="https://maps.app.goo.gl/3jWvGLGp5su4tinu6" target="_blank" rel="noopener">Přečíst recenze</a></p>
+      <p class="muted">Přes patnáct let kopeme, bouráme a&nbsp;stavíme cesty na Velkobítešsku a&nbsp;Tišnovsku. Bagry, nakladače i&nbsp;nákladní auta máme vlastní, takže na nikoho nečekáme.</p>
+      <dl>
+        <dt>Majitel</dt><dd>Miroslav Urbánek, Katov&nbsp;87</dd>
+        <dt>Kde jezdíme</dt><dd>Bítešsko, Tišnovsko, Žďársko, Brno-venkov. Po domluvě celá ČR.</dd>
+        <dt>Pro koho</dt><dd>Domácnosti, obce a&nbsp;firmy</dd>
+        <dt>Nacenění</dt><dd>Zdarma, po prohlídce na místě</dd>
+        <dt>Fakturace</dt><dd>IČO&nbsp;07339364</dd>
+        <dt>Pojištění</dt><dd>Odpovědnost u&nbsp;každé zakázky</dd>
+        <dt>Technika</dt><dd>Nákladní auta Volvo&nbsp;FM se sklápěcí korbou, podvalník na převoz strojů, pásové bagry a&nbsp;minibagry Volvo a&nbsp;Bobcat, kolový nakladač, dumpery včetně pásového minidumperu do sklepů a&nbsp;úzkých míst. K&nbsp;tomu hydraulické kladivo, drapák na betonové bloky, vibrační deska a&nbsp;pěch na hutnění.</dd>
+        <dt>Odvoz</dt><dd>Zemina, suť i&nbsp;demoliční materiál, včetně likvidace nebo recyklace</dd>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ═══ FAQ ═══ -->
-<section class="section" id="faq">
-  <div class="wrap">
-    <div class="sec-head" data-reveal>
-      <div class="eyebrow">Časté otázky</div>
-      <h2>Na co se nás <span class="accent-w">často ptáte</span>.</h2>
+<section class="layer l5" id="kontakt" data-km="Poptávka">
+  <svg class="contour" aria-hidden="true"><use href="#c2"/></svg>
+  <div class="wrap kontakt">
+    <div>
+      <h2>Kde se bude <span class="acc">kopat?</span></h2>
+      <p class="lead" style="margin-top:18px">Nejrychlejší je zavolat. Nebo nechte číslo a&nbsp;ozveme se vám.</p>
+      <ul class="kinfo">
+        <li><small>Telefon, i&nbsp;o&nbsp;víkendu</small><a href="tel:+420777310268">+420&nbsp;777&nbsp;310&nbsp;268</a></li>
+        <li><small>WhatsApp, sem pošlete i&nbsp;fotky místa</small><a href="https://wa.me/420777310268" target="_blank" rel="noopener">Napsat zprávu</a></li>
+        <li><small>E-mail</small><a href="mailto:zpurbanek@seznam.cz">zpurbanek@seznam.cz</a></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/zpurbanek/" target="_blank" rel="noopener">@zpurbanek</a></li>
+        <li><small>Adresa a&nbsp;IČO</small><b>Katov&nbsp;87, 594&nbsp;55, IČO&nbsp;07339364</b></li>
+      </ul>
     </div>
-    <div class="faq" data-stagger>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">Kolik stojí nacenění zakázky?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Nic. Přijedeme se podívat na místo a připravíme nezávaznou cenovou nabídku zdarma.</p></div></div></div>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">Jak rychle přistavíte kontejner?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Termín přistavení domluvíme podle vás, často to stihneme hned v řádu hodin. K dispozici jsou velikosti 3, 5, 7 a 10 m³.</p></div></div></div>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">V jaké oblasti pracujete?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Sídlíme v Katově a pracujeme hlavně na Velkobítešsku, Tišnovsku, Žďársku a na Brně-venkov. Jste dál? Po domluvě přijedeme kamkoli po celé ČR.</p></div></div></div>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">Dovolám se i o víkendu nebo večer?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Ano. Telefon zvedáme kdykoli, i večer a o víkendu. Termín samotné práce pak domluvíme podle vás.</p></div></div></div>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">Jste pojištění?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Ano, všechny práce provádíme s pojištěním odpovědnosti.</p></div></div></div>
-      <div class="faq__item"><button class="faq__q" aria-expanded="false">Odvezete i zeminu a suť po výkopu nebo demolici?<span class="faq__icon"></span></button><div class="faq__a"><div><p>Ano. Přebytečnou zeminu, suť i demoliční materiál odvezeme a zajistíme ekologickou likvidaci nebo recyklaci.</p></div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ KONTAKT ═══ -->
-<section class="section section--dark" id="kontakt">
-  <div class="wrap">
-    <div class="cta-big" data-reveal>
-      <div class="eyebrow">Kontakt</div>
-      <h2>Máte práci?<br><span class="accent-w">Ozvěte se.</span></h2>
-      <p class="lead">Přijedeme, podíváme se a nacenění máte zdarma. Svoji zakázku nebo dotaz nám klidně popište v e-mailu nebo SMS.</p>
-      <div class="cta-big__btns">
-        <span class="magnet" id="magnet"><a href="tel:+420777310268" class="btn btn--primary btn--xl"><svg class="i"><use href="#i-phone"/></svg>+420 777 310 268</a></span>
-        <a href="mailto:zpurbanek@seznam.cz" class="btn btn--ghost btn--xl" id="ctaMail"><svg class="i"><use href="#i-mail"/></svg>Napsat e-mail</a>
-      </div>
-    </div>
-
-    <div class="contact">
-      <div class="contact__info" data-stagger>
-        <a class="ci" href="tel:+420777310268"><span class="ci__ic"><svg><use href="#i-phone"/></svg></span><span><small>Telefon</small><b>+420 777 310 268</b></span></a>
-        <a class="ci" href="https://wa.me/420777310268" target="_blank" rel="noopener"><span class="ci__ic"><svg><use href="#i-chat"/></svg></span><span><small>WhatsApp</small><b>Napsat zprávu</b></span></a>
-        <a class="ci" href="mailto:zpurbanek@seznam.cz"><span class="ci__ic"><svg><use href="#i-mail"/></svg></span><span><small>E-mail</small><b>zpurbanek@seznam.cz</b></span></a>
-        <a class="ci" href="https://www.instagram.com/zpurbanek" target="_blank" rel="noopener"><span class="ci__ic"><svg><use href="#i-insta"/></svg></span><span><small>Instagram</small><b>@zpurbanek</b></span></a>
-        <div class="ci"><span class="ci__ic"><svg><use href="#i-pin"/></svg></span><span><small>Adresa</small><b>Katov 87, 594 55 Katov</b></span></div>
-        <div class="map">
-          <iframe src="https://maps.google.com/maps?q=Zemn%C3%AD%20pr%C3%A1ce%20Urb%C3%A1nek%2C%20Katov%2087%2C%20594%2055%20Katov&z=13&hl=cs&output=embed"
-                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa – Zemní práce Urbánek, Katov" allowfullscreen></iframe>
-        </div>
-      </div>
-
-      <!-- Formulář odesílá FormSubmit.co na e-mail. Při prvním odeslání přijde aktivační e-mail, stačí jednou potvrdit. -->
-      <form id="poptavka" class="form" action="https://formsubmit.co/zpurbanek@seznam.cz" method="POST" data-reveal>
-        <h3>Nezávazná poptávka</h3>
-        <p>Vyplňte pár údajů a ozveme se vám co nejdříve. Nacenění je zdarma.</p>
-
-        <input type="hidden" name="_subject" value="Nová poptávka z webu – Zemní práce Urbánek" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_next" value="" />
-        <input type="hidden" name="Odkud" id="qf-src" value="" />
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-
-        <div class="form__row">
-          <div class="field"><label for="qf-name">Jméno *</label><input id="qf-name" type="text" name="Jméno" required autocomplete="name" placeholder="Jan Novák" /></div>
-          <div class="field"><label for="qf-phone">Telefon *</label><input id="qf-phone" type="tel" name="Telefon" required autocomplete="tel" placeholder="+420 …" /></div>
-        </div>
-        <div class="form__row">
-          <div class="field"><label for="qf-email">E-mail</label><input id="qf-email" type="email" name="email" autocomplete="email" placeholder="nepovinné" /></div>
-          <div class="field"><label for="qf-service">Co potřebujete</label>
-            <select id="qf-service" name="Služba">
-              <option value="">Vyberte službu</option>
-              <option>Zemní a výkopové práce</option>
-              <option>Demolice a bourání</option>
-              <option>Kontejner 3 m³</option>
-              <option>Kontejner 5 m³</option>
-              <option>Kontejner 7 m³</option>
-              <option>Kontejner 10 m³</option>
-              <option>Výstavba cest a zpevněných ploch</option>
-              <option>Dovoz sypkých materiálů</option>
-              <option>Terénní úpravy</option>
-              <option>Kamenné odláždění a propustky</option>
-              <option>Betonáže a základy</option>
-              <option>Betonové ploty</option>
-              <option>Něco jiného</option>
-            </select>
-          </div>
-        </div>
-        <div class="field"><label for="qf-msg">Popis zakázky *</label><textarea id="qf-msg" name="Popis zakázky" required placeholder="Např. výkop základů pro RD v Tišnově, přistavení kontejneru na suť, demolice stodoly…"></textarea></div>
-        <button type="submit" class="btn btn--primary">Odeslat poptávku<svg class="i arr"><use href="#i-arrow"/></svg></button>
-        <p class="form__note">Údaje použijeme jen pro vyřízení vaší poptávky.</p>
+    <div>
+      <!-- Odesílá FormSubmit.co na e-mail, stejně jako původní web. Po odeslání přesměruje na dekujeme.html. -->
+      <form class="tabule" id="tabule" action="https://formsubmit.co/zpurbanek@seznam.cz" method="POST">
+        <input type="hidden" name="_subject" value="Nová poptávka z webu – Zemní práce Urbánek">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://zemniprace-urbanek.cz/dekujeme.html">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <h3>Napište nám</h3>
+        <div class="fld"><label for="tf-msg">Co potřebujete?</label><textarea id="tf-msg" name="Co potřebují" rows="3" required placeholder="Třeba výkop pro bazén v&nbsp;Tišnově"></textarea><span class="err" data-err="tf-msg"></span></div>
+        <div class="fld"><label for="tf-name">Jméno</label><input id="tf-name" name="Jméno" autocomplete="name" required><span class="err" data-err="tf-name"></span></div>
+        <div class="fld"><label for="tf-phone">Telefon</label><input id="tf-phone" name="Telefon" type="tel" autocomplete="tel" required><span class="err" data-err="tf-phone"></span></div>
+        <button class="btn btn--accent" type="submit">Poslat, ozveme se</button>
+        <p class="tab-note">Údaje použijeme jen k&nbsp;vyřízení poptávky. <a href="ochrana-udaju.html">Ochrana údajů</a></p>
       </form>
     </div>
   </div>
 </section>
-
 </main>
 
-<!-- ═══ PATIČKA ═══ -->
 <footer class="footer">
+  <div class="dozer-band" id="dozer" aria-hidden="true">
+    <div class="ground"></div>
+    <div class="dz-rig"><div class="dz-berm"></div>
+      <svg class="dozer" viewBox="0 0 170 74">
+        <!-- buldozer z boku, radlice vpravo -->
+        <g class="dz-body">
+          <path d="M3 44l7-2 2 10-8 2Z" fill="#3A3D42"/><path d="M5 52l-2 9 4-1 2-8Z" fill="#555A61"/>
+          <rect x="12" y="38" width="96" height="12" rx="2" fill="#D9A400"/>
+          <path d="M40 22h60l6 16H40Z" fill="#F5C100"/>
+          <path d="M40 22h60l2 5H40Z" fill="#FFD43B" opacity=".6"/>
+          <g stroke="#B88A00" stroke-width="1.1"><path d="M94 26v11M97 26v11M100 26v11"/><path d="M48 30h40"/></g>
+          <rect x="84" y="9" width="3.4" height="14" fill="#2A2C30"/><rect x="83" y="7.5" width="5.4" height="2.4" rx="1" fill="#1A1B1E"/>
+          <path d="M14 6h30l3 4v28H12V10Z" fill="#F5C100"/>
+          <rect x="12" y="3" width="36" height="4.5" rx="1.2" fill="#E2AE00"/>
+          <path d="M16 11h12v16H16Z" fill="#26292E"/><path d="M30 11h13l1.5 16H30Z" fill="#26292E"/>
+          <path d="M17 12h5l-4 9h-1Z M31 12h4l-4 10h0Z" fill="#9FB6D6" opacity=".35"/>
+          <path d="M12 31h36" stroke="#C99700" stroke-width="1"/>
+          <rect x="22" y="29" width="7" height="1.6" rx=".6" fill="#2A2C30"/>
+          <path d="M60 52L124 50" stroke="#B88A00" stroke-width="5" stroke-linecap="round"/>
+          <path d="M98 32L122 42" stroke="#8C939B" stroke-width="3.4" stroke-linecap="round"/><path d="M110 37L122 42" stroke="#D5DADF" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <g class="dz-blade">
+          <path d="M120 18c8 6 11 18 9 34l-1 12h9l1-12c2-16-3-28-12-36Z" fill="#E2AE00"/>
+          <path d="M121 20c6 6 8 16 7 30" stroke="#B88A00" stroke-width="1.2" fill="none"/>
+          <rect x="127" y="62" width="11" height="3.6" rx=".8" fill="#4B4F55"/>
+        </g>
+        <rect x="8" y="50" width="106" height="22" rx="11" fill="#151515"/>
+        <rect x="8" y="50" width="106" height="22" rx="11" fill="none" stroke="#3A3A3A" stroke-width="3" class="grouser"/>
+        <circle cx="19" cy="61" r="8" fill="#2E3035"/><circle cx="19" cy="61" r="3.4" fill="#5A5E65"/>
+        <circle cx="103" cy="61" r="8" fill="#2E3035"/><circle cx="103" cy="61" r="3" fill="#5A5E65"/>
+        <g fill="#26282C"><circle cx="36" cy="65" r="4.4"/><circle cx="51" cy="65" r="4.4"/><circle cx="66" cy="65" r="4.4"/><circle cx="81" cy="65" r="4.4"/></g>
+        <g fill="#4A4D53"><circle cx="36" cy="65" r="1.6"/><circle cx="51" cy="65" r="1.6"/><circle cx="66" cy="65" r="1.6"/><circle cx="81" cy="65" r="1.6"/></g>
+        <circle cx="62" cy="54" r="2.4" fill="#8C939B"/>
+      </svg></div>
+  </div>
   <div class="wrap">
     <div class="footer__grid">
-      <div>
-        <a href="#top" class="logo" style="margin-bottom:16px"><span class="logo__mark">U</span><span class="logo__txt"><small>Zemní práce</small><strong>Urbánek</strong></span></a>
-        <p style="max-width:36ch">Výkopy, demolice, kontejnery a cesty na Velkobítešsku a Tišnovsku. Po domluvě po celé ČR.</p>
-      </div>
-      <div>
-        <h4>Služby</h4>
-        <ul>
-          <li><a href="#sluzby">Zemní a výkopové práce</a></li>
-          <li><a href="#sluzby">Demolice a bourání</a></li>
-          <li><a href="#kontejnery">Kontejnery na suť</a></li>
-          <li><a href="#sluzby">Cesty a terénní úpravy</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Kontakt</h4>
-        <ul>
-          <li><a href="tel:+420777310268">+420 777 310 268</a></li>
-          <li><a href="mailto:zpurbanek@seznam.cz">zpurbanek@seznam.cz</a></li>
-          <li>Katov 87, 594 55 Katov</li>
-          <li>IČO: 07339364</li>
-        </ul>
-      </div>
+      <div><h4>Zemní práce Urbánek</h4><p style="max-width:34ch;margin:0">Výkopy, demolice a&nbsp;cesty na Velkobítešsku a&nbsp;Tišnovsku. Po domluvě po celé ČR.</p></div>
+      <div><h4>Služby</h4><ul><li><a href="#sluzby">Výkopy a&nbsp;přípojky</a></li><li><a href="#sluzby">Demolice</a></li><li><a href="#sluzby">Cesty a&nbsp;odláždění</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+420777310268">+420&nbsp;777&nbsp;310&nbsp;268</a></li><li><a href="mailto:zpurbanek@seznam.cz">zpurbanek@seznam.cz</a></li><li>Katov&nbsp;87, 594&nbsp;55</li><li>IČO&nbsp;07339364</li></ul></div>
     </div>
-    <div class="footer__bottom">
-      <span>© 2026 Zemní práce Urbánek · Miroslav Urbánek</span>
-      <span>Web vytvořil Radek Lavický · IČO: 30176778</span>
-    </div>
+    <div class="footer__bottom"><span>© 2026 Miroslav Urbánek</span><span><a href="ochrana-udaju.html">Ochrana osobních údajů</a></span><span>Web: Radek Lavický</span></div>
   </div>
 </footer>
 
-<!-- Mobilní lišta -->
-<div class="mbar" id="mbar">
-  <a href="tel:+420777310268" class="mbar__call"><svg class="i"><use href="#i-phone"/></svg>Zavolat</a>
-  <a href="https://wa.me/420777310268" target="_blank" rel="noopener" class="mbar__wa"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a>
-</div>
-
-<!-- Lightbox -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Náhled fotky">
-  <button class="lb__close" id="lbClose" aria-label="Zavřít"><svg class="i"><use href="#i-x"/></svg></button>
-  <button class="lb__prev" id="lbPrev" aria-label="Předchozí"><svg class="i"><use href="#i-left"/></svg></button>
-  <img id="lbImg" src="" alt="" />
-  <button class="lb__next" id="lbNext" aria-label="Další"><svg class="i"><use href="#i-right"/></svg></button>
+  <button class="lb__close" id="lbClose" type="button" aria-label="Zavřít"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb__prev" id="lbPrev" type="button" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <img id="lbImg" src="data:," alt="">
+  <button class="lb__next" id="lbNext" type="button" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
   <div class="lb__cap" id="lbCap"></div>
 </div>
+<div class="mbar"><a href="tel:+420777310268">Zavolat</a><a href="https://wa.me/420777310268" target="_blank" rel="noopener">WhatsApp</a></div>
 
-<script src="script.js?v=20261101c" defer></script>
+<script src="web.js?v=2"></script>
+<script>
+/* Silnice jako posuvník stránky. Volvo jede po křivce podle scrollu, natáčí se v zatáčkách a couvá, když jedete nahoru.
+   Chytit a táhnout Volvo = posouvat stránku. Klik na silnici = skok na to místo. Cedule = sekce, rozsvítí se, když kolem nich Volvo projede.
+   Rozměry se měří jen při načtení a změně výšky stránky, při scrollu se nic neměří. */
+(() => {
+  const { $, $$, reduce, clamp } = window.UB;
+  const header = $('#header'), doc = document.documentElement;
+  const road = $('#road'), svg = $('#roadSvg'), truck = $('#truck'), load = $('.load', truck);
+  const site = $('#site'), pile = $('#pile'), mound = $('#mound'), signsBox = $('#signs'), tip = $('#roadTip');
+  const done = $('.r-done', svg);
+  const secs = $$('[data-km]');
+  const ACT = .35; // sekce je aktivní, když její začátek mine 35 % výšky okna
+  let W, H, k, len, s0, s1, tw, tl, path, max = 1, tops = [], signs = [], lut = [];
+  let cur = 0, target = 0, raf = 0, lastY = scrollY, drag = null;
+
+  /* nakládka: tři lžíce, hromada se zmenšuje, korba se plní. Když začnete scrollovat dřív, nakládka se dokončí hned. */
+  let loaded = false;
+  const setFill = (n) => { load.style.setProperty('--fill', n / 3); pile.style.transform = `scale(${1 - n * .22})`; };
+  const finishLoad = (wiggle) => {
+    if (loaded) return; loaded = true;
+    setFill(3); road.classList.remove('is-loading');
+    if (wiggle) road.classList.add('is-ready');
+  };
+  if (reduce || scrollY > 40) finishLoad(false);
+  else {
+    road.classList.add('is-loading');
+    let n = 0; const up = $('.upper', site);
+    up.addEventListener('animationiteration', () => setFill(++n));
+    up.addEventListener('animationend', () => finishLoad(true));
+  }
+
+  /* p (0–1 scrollu) <-> délka po silnici <-> svislá poloha v pásu */
+  const sOf = (p) => s0 + clamp(p) * (s1 - s0);
+  const pOfY = (y) => { // y v pásu -> p, přes tabulku bodů silnice
+    let lo = 0, hi = lut.length - 1;
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (lut[m].y < y) lo = m; else hi = m; }
+    const a = lut[lo], b = lut[hi], t = b.y === a.y ? 0 : clamp((y - a.y) / (b.y - a.y));
+    return clamp((a.s + (b.s - a.s) * t - s0) / (s1 - s0));
+  };
+  const secAt = (p) => { const y = p * max + innerHeight * ACT; let i = 0; tops.forEach((t, j) => { if (t <= y) i = j; }); return i; };
+
+  const build = () => {
+    W = road.clientWidth; H = road.clientHeight; k = W / 100;
+    const roadW = 30 * k, cx = W * .625, amp = 11 * k, per = 420;
+    let d = '';
+    for (let y = 0; y <= H; y += 6) {
+      const ramp = clamp((y - 70 * k) / 160);
+      d += (y ? 'L' : 'M') + (cx + amp * Math.sin((y - 70 * k) / per * 2 * Math.PI) * ramp).toFixed(1) + ' ' + y + ' ';
+    }
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const [sh, ed, as, dn, da] = $$('path', svg);
+    [sh, ed, as, dn, da].forEach(p => p.setAttribute('d', d));
+    sh.style.strokeWidth = roadW + 12 * k; ed.style.strokeWidth = roadW + 3.5 * k; as.style.strokeWidth = roadW;
+    dn.style.strokeWidth = roadW * .36;
+    da.style.strokeWidth = Math.max(1, 1.6 * k); da.style.strokeDasharray = `${8 * k} ${10 * k}`;
+    path = as; len = path.getTotalLength();
+    done.style.strokeDasharray = `0 ${len}`;
+    lut = []; for (let s = 0; s <= len; s += 3) { const pt = path.getPointAtLength(s); lut.push({ s, y: pt.y }); }
+    tw = 26 * k; tl = 60 * k;
+    truck.style.width = tw + 'px'; truck.style.height = tl + 'px';
+    site.style.transform = `scale(${k})`;
+    s0 = 50 * k; s1 = len - tl / 2 - 8 * k;
+    const m = path.getPointAtLength(s1 - tl * .5 - 19 * k);
+    mound.style.left = m.x + 'px'; mound.style.top = m.y + 'px';
+    mound.style.width = 46 * k + 'px'; mound.style.height = 34 * k + 'px'; mound.style.margin = `${-17 * k}px 0 0 ${-23 * k}px`;
+
+    max = Math.max(1, doc.scrollHeight - innerHeight);
+    tops = secs.map(s => s.getBoundingClientRect().top + scrollY);
+    // cedule stojí přesně tam, kde bude Volvo ve chvíli, kdy se sekce rozsvítí
+    signsBox.innerHTML = '';
+    signs = secs.slice(1).map((s, i) => {
+      const a = document.createElement('a');
+      a.className = 'sign'; a.href = '#' + s.id;
+      a.innerHTML = `<i>${i + 1}</i><span>${s.dataset.km}</span>`;
+      a.setAttribute('aria-label', 'Přejít na: ' + s.dataset.km);
+      const p = clamp((tops[i + 1] - innerHeight * ACT) / max);
+      const pt = path.getPointAtLength(sOf(p));
+      a.style.top = pt.y + 'px';
+      a.style.right = (W - (pt.x - roadW / 2 - 7 * k)) + 'px';
+      signsBox.appendChild(a);
+      return a;
+    });
+    cur = target = clamp(scrollY / max);
+    place(cur); state();
+  };
+
+  let lastAng = 0;
+  const place = (p) => {
+    const s = sOf(p);
+    const a = path.getPointAtLength(s), b = path.getPointAtLength(Math.min(len, s + 2));
+    lastAng = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI - 90;
+    truck.style.transform = `translate3d(${a.x - tw / 2}px,${a.y - tl / 2}px,0) rotate(${lastAng.toFixed(2)}deg)`;
+    done.style.strokeDasharray = `${Math.max(0, s - tl / 2)} ${len}`;
+  };
+
+  // plynulé dojíždění Volva k poloze scrollu (při tažení jede přímo)
+  const tick = () => {
+    cur += (target - cur) * .22;
+    if (Math.abs(target - cur) < .0004) cur = target;
+    place(cur);
+    raf = cur !== target ? requestAnimationFrame(tick) : 0;
+  };
+  let dumped = false;
+  const state = () => {
+    const p = target, i = secAt(p);
+    if (p > .985 && !dumped) {
+      dumped = true;
+      road.classList.add('is-dumped', 'is-tipping');
+      setTimeout(() => road.classList.remove('is-tipping'), 1300);
+      setTimeout(() => road.classList.add('is-cleared'), 2600);
+    }
+    signs.forEach((a, j) => {
+      const on = j === i - 1;
+      a.classList.toggle('is-on', on);
+      a.classList.toggle('is-past', j < i - 1);
+      on ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current');
+    });
+  };
+
+  const onScroll = () => {
+    const y = scrollY;
+    if (!loaded && y > 40) finishLoad(false);
+    if (!drag) road.classList.toggle('is-reverse', y < lastY - 1 && y > 0);
+    lastY = y;
+    header.classList.toggle('is-solid', y > 20);
+    target = clamp(y / max);
+    if (drag || reduce) { cur = target; place(cur); } else if (!raf) raf = requestAnimationFrame(tick);
+    state();
+    window.UB.onScroll && window.UB.onScroll();
+  };
+
+  /* tažení a klikání */
+  const yIn = (e) => e.clientY - road.getBoundingClientRect().top;
+  const truckY = () => path.getPointAtLength(sOf(cur)).y;
+  const scrollToP = (p, smooth) => scrollTo({ top: clamp(p) * max, behavior: smooth && !reduce ? 'smooth' : 'auto' });
+  road.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || e.target.closest('.sign')) return;
+    const onTruck = e.target.closest('.truck');
+    if (e.pointerType === 'touch' && !onTruck) return; // na mobilu: klepnutí skočí (click), tažení jen za Volvo
+    e.preventDefault();
+    const y = yIn(e);
+    if (!onTruck && Math.abs(y - truckY()) > tl * .6) { scrollToP(pOfY(y), true); return; }
+    drag = { off: y - truckY(), id: e.pointerId };
+    road.setPointerCapture(e.pointerId);
+    road.classList.add('is-drag');
+    road.classList.remove('is-reverse');
+    if (!loaded) finishLoad(false);
+  });
+  road.addEventListener('pointermove', (e) => {
+    const y = yIn(e);
+    if (drag && e.pointerId === drag.id) { scrollToP(pOfY(y - drag.off), false); showTip(y - drag.off, secAt(clamp(scrollY / max))); return; }
+    if (e.pointerType === 'mouse' && !e.target.closest('.sign')) showTip(y, secAt(pOfY(y)));
+    else hideTip();
+  });
+  const endDrag = (e) => { if (!drag || e.pointerId !== drag.id) return; drag = null; road.classList.remove('is-drag'); hideTip(); };
+  road.addEventListener('pointerup', endDrag);
+  road.addEventListener('pointercancel', endDrag);
+  road.addEventListener('pointerleave', () => { if (!drag) hideTip(); });
+  road.addEventListener('click', (e) => { // klepnutí prstem na silnici
+    if (e.target.closest('.sign,.truck') || e.pointerType === 'mouse') return;
+    scrollToP(pOfY(yIn(e)), true);
+  });
+  const showTip = (y, i) => { tip.textContent = i === 0 ? 'Úvod' : secs[i].dataset.km; tip.style.top = y + 'px'; tip.classList.add('is-on'); };
+  const hideTip = () => tip.classList.remove('is-on');
+
+  addEventListener('scroll', () => { if (!onScroll.t) { onScroll.t = 1; requestAnimationFrame(() => { onScroll.t = 0; onScroll(); }); } }, { passive: true });
+  let rt; const rebuild = () => { clearTimeout(rt); rt = setTimeout(build, 120); };
+  addEventListener('resize', rebuild);
+  // výška stránky se mění (fotky se načtou, otevře se otázka) -> cedule se přepočítají
+  new ResizeObserver(rebuild).observe(document.body);
+  document.fonts && document.fonts.ready.then(build);
+  build();
+  header.classList.toggle('is-solid', scrollY > 20);
+
+  // buldozer v patičce
+  const dz = $('#dozer');
+  const dzDist = () => {
+    const rail = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--rail')) || 0;
+    dz.style.setProperty('--dist', Math.max(60, dz.clientWidth - rail - 290) + 'px');
+  };
+  dzDist(); addEventListener('resize', dzDist);
+  new IntersectionObserver((es, o) => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    dzDist(); dz.classList.add('in'); o.disconnect();
+    setTimeout(() => dz.classList.add('is-done'), reduce ? 0 : 4500);
+  }), { threshold: .6 }).observe(dz);
+})();
+
+/* Služby: klik na řádek ho rozbalí a vpravo ukáže fotku té služby */
+(() => {
+  const { $, $$ } = window.UB;
+  const items = $$('.svc__item'), img = $('#svcImg'), cap = $('#svcCap');
+  if (!img) return;
+  const pick = (it) => {
+    items.forEach(x => { const on = x === it; x.classList.toggle('is-on', on); $('.svc__head', x).setAttribute('aria-expanded', on); });
+    if (img.getAttribute('src') === it.dataset.img) return;
+    img.classList.add('is-swap');
+    const pre = new Image(); pre.src = it.dataset.img;
+    pre.onload = () => { img.src = it.dataset.img; cap.textContent = it.dataset.cap; requestAnimationFrame(() => img.classList.remove('is-swap')); };
+  };
+  items.forEach(it => {
+    const h = $('.svc__head', it);
+    h.addEventListener('click', () => {
+      if (it.classList.contains('is-on') && innerWidth < 861) { it.classList.remove('is-on'); h.setAttribute('aria-expanded', 'false'); return; }
+      pick(it);
+    });
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches) h.addEventListener('mouseenter', () => { const p = new Image(); p.src = it.dataset.img; });
+  });
+})();
+
+/* Realizace: vodorovný pás. Na počítači jemně ujíždí při scrollu, šipkami se projde celý, na mobilu se táhne. */
+(() => {
+  const { $, $$, reduce, clamp } = window.UB;
+  const hs = $('#realizace'), track = $('#track'), bar = $('#hbar'), view = track.parentElement;
+  const prevB = $('#hsPrev'), nextB = $('#hsNext');
+  const DRIFT = .45;
+  let drift = false, distance = 0, manual = 0, hCur = 0, hTarget = 0, hRaf = 0, secTop = 0, secH = 0;
+  // sama ujede jen kousek (max půl šířky okna), zbytek se projde šipkami
+  const auto = () => clamp((innerHeight * .3 - (secTop - scrollY)) / secH) * Math.min(distance * DRIFT, view.clientWidth * .5);
+  const ui = (off, mx) => { bar.style.transform = `scaleX(${mx > 0 ? off / mx : 0})`; prevB.disabled = off <= 2; nextB.disabled = off >= mx - 2; };
+  const anim = () => {
+    hCur += (hTarget - hCur) * .1;
+    if (Math.abs(hTarget - hCur) < .4) hCur = hTarget;
+    track.style.transform = `translate3d(${-hCur}px,0,0)`;
+    ui(hCur, distance);
+    hRaf = hCur !== hTarget ? requestAnimationFrame(anim) : 0;
+  };
+  const set = () => { hTarget = clamp(auto() + manual, 0, distance); if (!hRaf) hRaf = requestAnimationFrame(anim); };
+  const layout = () => {
+    drift = innerWidth >= 760 && !reduce;
+    hs.classList.toggle('is-drift', drift);
+    track.style.transform = '';
+    const r = hs.getBoundingClientRect(); secTop = r.top + scrollY; secH = r.height;
+    if (!drift) return ui(track.scrollLeft, track.scrollWidth - track.clientWidth);
+    track.scrollLeft = 0;
+    distance = Math.max(0, track.scrollWidth - view.clientWidth);
+    hCur = hTarget = clamp(auto() + manual, 0, distance);
+    track.style.transform = `translate3d(${-hCur}px,0,0)`;
+    ui(hCur, distance);
+  };
+  const step = () => Math.min(view.clientWidth * .8, ($('.work', track).offsetWidth + 18) * 2);
+  const move = (dir) => {
+    if (!drift) return track.scrollBy({ left: dir * step(), behavior: reduce ? 'auto' : 'smooth' });
+    manual = clamp(hTarget + dir * step(), 0, distance) - auto(); set();
+  };
+  prevB.addEventListener('click', () => move(-1));
+  nextB.addEventListener('click', () => move(1));
+  track.addEventListener('scroll', () => { if (!drift) ui(track.scrollLeft, track.scrollWidth - track.clientWidth); }, { passive: true });
+  view.addEventListener('wheel', (e) => { // vodorovné gesto touchpadu nebo Shift + kolečko
+    const dx = e.deltaX || (e.shiftKey ? e.deltaY : 0);
+    if (!drift || !dx || Math.abs(dx) < Math.abs(e.shiftKey ? 0 : e.deltaY)) return;
+    e.preventDefault(); manual = clamp(hTarget + dx, 0, distance) - auto(); set();
+  }, { passive: false });
+  // klávesnicí: fokus na fotku ji v pásu ukáže
+  $$('.work', track).forEach((w) => w.addEventListener('focus', () => {
+    if (!drift) return;
+    const x = w.offsetLeft - parseFloat(getComputedStyle(track).paddingLeft);
+    if (x < hTarget || x + w.offsetWidth > hTarget + view.clientWidth - 60) { manual = clamp(x, 0, distance) - auto(); set(); }
+    view.scrollLeft = 0;
+  }));
+  window.UB.onScroll = () => { if (drift) set(); };
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(layout, 150); });
+  addEventListener('load', layout);
+  layout();
+
+  // náhled fotky
+  const works = $$('.work'), lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+  let i0 = 0, lastFocus = null;
+  const show = (i) => {
+    i0 = (i + works.length) % works.length;
+    const img = $('img', works[i0]);
+    lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt;
+    const fc = $('figcaption', works[i0]);
+    lbCap.innerHTML = `<b>${fc.querySelector('b').textContent}</b>, ${fc.querySelector('span').textContent} <span>(${i0 + 1}\u00a0z\u00a0${works.length})</span>`;
+  };
+  const open = (i) => { lastFocus = document.activeElement; show(i); lb.classList.add('open'); lb.removeAttribute('hidden'); document.body.style.overflow = 'hidden'; $('#lbClose').focus(); };
+  const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lastFocus && lastFocus.focus(); };
+  works.forEach((w, i) => {
+    w.addEventListener('click', () => open(i));
+    w.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+  });
+  $('#lbClose').addEventListener('click', close);
+  $('#lbPrev').addEventListener('click', () => show(i0 - 1));
+  $('#lbNext').addEventListener('click', () => show(i0 + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+  addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') show(i0 + 1);
+    if (e.key === 'ArrowLeft') show(i0 - 1);
+    if (e.key === 'Tab') { // fokus zůstává v náhledu
+      const f = $$('button', lb), a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+    }
+  });
+})();
+</script>
 </body>
 </html>
